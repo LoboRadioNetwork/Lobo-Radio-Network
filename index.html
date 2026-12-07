@@ -26,8 +26,13 @@ a.btn[href="#stations"]{font-size:1.02em !important;padding:8px 20px !important}
 .card p{font-size:13.5px;line-height:1.4;margin-bottom:6px}
 .gb-herd{padding:10px 12px !important;margin:12px auto !important}
 .approw{gap:10px;margin:12px calc(50% - 50vw);padding:0 8px}
-.appblock{padding:10px !important}
-.appblock img[style*="width:150px"]{width:92px !important;height:92px !important}
+.appcell{display:block;flex:1 1 0;min-width:0;box-sizing:border-box;text-align:center;text-decoration:none;color:inherit;border:2px solid #d4af37;border-radius:12px;padding:12px 10px;background:rgba(212,175,55,.07)}
+.appcell:hover{background:rgba(212,175,55,.18)}
+.appcell img{width:92px;height:92px;border-radius:20px}
+.appcell img.appbanner{width:100%;height:auto;border-radius:8px}
+.appcell h3{font-size:16px;margin:8px 0 4px;color:#e8c56a}
+.appcell p{font-size:13.5px;line-height:1.4;margin:0 0 8px}
+.appcell .get{font-weight:bold;color:#e8c56a;font-size:14px}
 .sponsors{grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:10px auto 6px;max-width:420px}
 footer{margin-top:20px;padding:14px 14px 18px;font-size:13.5px}
 @media (max-width:640px){h1{font-size:22px}.cards{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}}
@@ -61,51 +66,24 @@ atOptions = {'key' : '60965a643bd61658c93f894e445196d7','format' : 'iframe','hei
 </div>
 <div class="gb-herd" style="border:2px dashed #d4af37;border-radius:10px;padding:14px 18px;margin:18px auto;max-width:640px;background:rgba(212,175,55,.08)"><p style="margin:0">📖 <strong>SIGN OUR GUEST BOOK!</strong> Join the Founding Herd — the first 100 names are charter members, first to hear about giveaways, launches, and live events — and every signer gets an on-air mention! <a href="guestbook.html"><strong>Sign the book →</strong></a></p></div>
 <div class="approw">
-<div class="appblock" style="border:3px solid #d4af37;border-radius:12px;padding:14px;margin:0;flex:1 1 0;max-width:none;min-width:0;text-align:center;background:rgba(212,175,55,.12)">
-<img src="lobo-app-development-banner.png" alt="Lobo App Development — two flagships, one app" style="width:100%;border-radius:8px">
-<h2 style="margin:10px 0 6px">🏆 THE LOBO FLAGSHIP APP — RADIO + TRANSIT IN ONE!</h2>
-<p style="margin:6px 0"><strong>Our two flagship apps in one:</strong> Mustang Dallas + Tejano Ritmo radio <strong>and</strong> Dallas Transit times — listen while you ride. Free, no ads, no account. English and Spanish.</p>
-<p style="margin:8px 0 4px;font-size:.93em">🔒 From <strong>Lobo Radio Network</strong> · <strong>Android only</strong> · Enter your email and we’ll send your download link · <strong>No spam, ever.</strong></p>
-<form class="dlgate" data-app="Lobo Flagship App" data-apk="lobo-flagship.apk" data-thanks="thanks-flagship" style="margin:12px 0">
-<label style="display:block;margin-bottom:8px"><strong>📧 Get the download — join the update list:</strong></label>
-<p style="margin:4px 0 8px;font-size:.93em">Why your email? When this app gets updates, upgrades, and new features, we want you to hear it from us first. Leave your email and the download is yours — we’ll only write when there’s something new to tell you.</p>
-<input type="email" name="email" required placeholder="you@email.com" style="padding:10px;border-radius:8px;border:1px solid #999;width:70%;max-width:280px">
-<button class="btn" type="submit">Send me the download</button>
-<p style="margin:6px 0;font-size:.88em">We’ll only email you about app updates and station news. No spam, ever.</p>
-</form>
-<p id="thanks-flagship" style="display:none;margin:12px 0">✅ <strong>You’re on the list!</strong> Your download should start — if not: <a class="btn" href="lobo-flagship.apk" download>⬇️ Download the Flagship — Free for Android</a></p>
-<p style="margin:6px 0;font-size:.92em">New from <strong>Lobo App Development</strong>, Nov 4, 2026. Tap the download, then open the file to install — Play Protect scans it automatically. Android only for now.</p>
-</div>
-<div class="appblock" style="border:2px solid #d4af37;border-radius:12px;padding:14px;margin:0;flex:1 1 0;max-width:none;min-width:0;text-align:center;background:rgba(212,175,55,.07)">
-<img src="assets/lobo-app-icon.jpg" alt="Lobo Radio app — medallion wolf logo" style="width:150px;height:150px;border-radius:28px">
-<h2 style="margin:10px 0 6px">📱 THE NEW LOBO RADIO APP IS HERE!</h2>
-<p style="margin:6px 0"><strong>Both stations in one app</strong> — Mustang Dallas country and Tejano Ritmo, one tap to switch, and it remembers where you left off.</p>
-<p style="margin:8px 0 4px;font-size:.93em">🔒 From <strong>Lobo Radio Network</strong> · <strong>Android only</strong> · Enter your email and we’ll send your download link · <strong>No spam, ever.</strong></p>
-<form class="dlgate" data-app="Lobo Radio App" data-apk="loboradio.apk" data-thanks="thanks-radio" style="margin:12px 0">
-<label style="display:block;margin-bottom:8px"><strong>📧 Get the download — join the update list:</strong></label>
-<p style="margin:4px 0 8px;font-size:.93em">Why your email? When this app gets updates, upgrades, and new features, we want you to hear it from us first. Leave your email and the download is yours — we’ll only write when there’s something new to tell you.</p>
-<input type="email" name="email" required placeholder="you@email.com" style="padding:10px;border-radius:8px;border:1px solid #999;width:70%;max-width:280px">
-<button class="btn" type="submit">Send me the download</button>
-<p style="margin:6px 0;font-size:.88em">We’ll only email you about app updates and station news. No spam, ever.</p>
-</form>
-<p id="thanks-radio" style="display:none;margin:12px 0">✅ <strong>You’re on the list!</strong> Your download should start — if not: <a class="btn" href="loboradio.apk" download>⬇️ Download the App — Free for Android</a></p>
-<p style="margin:6px 0;font-size:.92em">Tap the download, then open the file to install. When you install it, your phone's built-in protection — Google Play Protect — scans the file automatically. Our app passed that scan with flying colors. Android only for now.</p>
-</div>
-<div class="appblock" style="border:3px solid #d4af37;border-radius:12px;padding:14px;margin:0;flex:1 1 0;max-width:none;min-width:0;text-align:center;background:rgba(245,178,0,.10)">
-<img src="assets/dallas-transit-icon.png" alt="Dallas Transit app — yellow and navy DART-style bus" style="width:150px;height:150px;border-radius:28px;border:3px solid #d4af37">
-<h2 style="margin:10px 0 6px">🚌 NEW FROM LOBO APP DEVELOPMENT: DALLAS TRANSIT!</h2>
-<p style="margin:6px 0"><strong>Next DART bus &amp; train times.</strong> Type the 5-digit Stop ID from any stop sign — the whole schedule book rides in the app. Free, no ads, no account. English or Spanish.</p>
-<p style="margin:8px 0 4px;font-size:.93em">🔒 From <strong>Lobo Radio Network</strong> · <strong>Android only</strong> · Enter your email and we’ll send your download link · <strong>No spam, ever.</strong></p>
-<form class="dlgate" data-app="Dallas Transit" data-apk="dallas-transit.apk" data-thanks="thanks-transit" style="margin:12px 0">
-<label style="display:block;margin-bottom:8px"><strong>📧 Get the download — join the update list:</strong></label>
-<p style="margin:4px 0 8px;font-size:.93em">Why your email? When this app gets updates, upgrades, and new features, we want you to hear it from us first. Leave your email and the download is yours — we’ll only write when there’s something new to tell you.</p>
-<input type="email" name="email" required placeholder="you@email.com" style="padding:10px;border-radius:8px;border:1px solid #999;width:70%;max-width:280px">
-<button class="btn" type="submit">Send me the download</button>
-<p style="margin:6px 0;font-size:.88em">We’ll only email you about app updates and station news. No spam, ever.</p>
-</form>
-<p id="thanks-transit" style="display:none;margin:12px 0">✅ <strong>You’re on the list!</strong> Your download should start — if not: <a class="btn" href="dallas-transit.apk" download>⬇️ Download Dallas Transit — Free for Android</a></p>
-<p style="margin:6px 0;font-size:.92em">Tap the download, then open the file to install. Play Protect scans it automatically — it passed. Android only for now. An independent rider tool from the Lobo workshop; not affiliated with DART.</p>
-</div>
+<a class="appcell" href="apps.html">
+<img class="appbanner" src="lobo-app-development-banner.png" alt="Lobo App Development — two flagships, one app">
+<h3>🏆 The Lobo Flagship App</h3>
+<p>Mustang Dallas + Tejano Ritmo radio and Dallas Transit times — listen while you ride.</p>
+<span class="get">Get the app →</span>
+</a>
+<a class="appcell" href="apps.html">
+<img src="assets/lobo-app-icon.jpg" alt="Lobo Radio app — medallion wolf logo">
+<h3>📱 The Lobo Radio App</h3>
+<p>Both stations in one app — one tap to switch.</p>
+<span class="get">Get the app →</span>
+</a>
+<a class="appcell" href="apps.html">
+<img src="assets/dallas-transit-icon.png" alt="Dallas Transit app — yellow and navy DART-style bus">
+<h3>🚌 Dallas Transit</h3>
+<p>Next DART bus &amp; train times from any stop sign's 5-digit Stop ID.</p>
+<span class="get">Get the app →</span>
+</a>
 </div>
 <h2>About the Network</h2>
 <p>The Lobo Radio Network is part of the Lobo Broadcasting Group, built in Dallas, Texas by Perry Sanders — 30 years a chef and kitchen man, now running radio his way: independent, listener-first, and always on.</p>
