@@ -123,3 +123,21 @@ canvas.game{background:#05050f;border:2px solid #d4af37;border-radius:8px;width:
 }
 
 .approw { display:flex; gap:14px; flex-wrap:nowrap; justify-content:center; align-items:stretch; width:100vw; margin:18px calc(50% - 50vw); padding:0 12px; box-sizing:border-box; }
+
+/* Compact Live365 embeds (Perry, Dec 7 2026): Live365's smallest true player
+   layout is s=md, designed at 450x316 (player) / 450x511 (played list).
+   Each iframe renders at its designed size and the whole widget is scaled
+   down uniformly, so no control is ever clipped. On-page footprint:
+   284x200 (player) and 284x322 (played), down from 300x640 each. */
+.l365 { width:284px; max-width:100%; overflow:hidden; margin:0 auto; border-radius:8px; }
+.l365 iframe { width:450px; border:0; display:block; transform:scale(.63); transform-origin:top left; }
+.l365-player { height:200px; }
+.l365-player iframe { height:316px; }
+.l365-played { height:322px; }
+.l365-played iframe { height:511px; }
+@media (max-width:380px) {
+  .l365 { width:248px; }
+  .l365 iframe { transform:scale(.55); }
+  .l365-player { height:174px; }
+  .l365-played { height:282px; }
+}
