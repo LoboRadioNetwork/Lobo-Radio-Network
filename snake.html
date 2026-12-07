@@ -1,0 +1,199 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Lobo Snake — Lobo Radio Network</title><meta name="description" content="Play Lobo Snake free on loboradio.com — eat the gold, grow long, don't bite your tail. The Lobo Arcade classic, free on phone or computer."><meta property="og:type" content="website"><meta property="og:site_name" content="Lobo Radio Network"><meta property="og:title" content="Lobo Snake — Lobo Radio Network"><meta property="og:description" content="Play Lobo Snake free — eat the gold, grow long, and don't bite your own tail. A Lobo Arcade game from the Lobo Radio Network, Dallas, Texas."><meta property="og:url" content="https://loboradio.com/snake.html"><meta property="og:image" content="https://loboradio.com/assets/og-card.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Lobo Snake — Lobo Radio Network"><meta name="twitter:description" content="Play Lobo Snake free — eat the gold, grow long, and don't bite your own tail. A Lobo Arcade game from the Lobo Radio Network, Dallas, Texas."><meta name="twitter:image" content="https://loboradio.com/assets/og-card.jpg"><link rel="stylesheet" href="style.css"><link rel="manifest" href="./manifest.json"><meta name="theme-color" content="#10101e"><link rel="apple-touch-icon" href="./icon-192.png"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2869197713613805" crossorigin="anonymous"></script></head>
+<body class="lobo">
+<!-- Adsterra top strip - Desktop 728x90 placement 32644500 / Mobile 320x50 key 60965a643bd61658c93f894e445196d7 -->
+<style>
+.lobo-adstrip{width:100%;display:flex;justify-content:center;align-items:flex-start;background:#000;overflow:hidden}
+.lobo-adstrip-inner{width:728px;height:90px;flex:0 0 auto}
+.lobo-adstrip-mobile{display:none}
+@media (max-width:760px){.lobo-adstrip-desktop{height:72px}.lobo-adstrip-desktop .lobo-adstrip-inner{transform:scale(.8);transform-origin:top center}}
+@media (max-width:620px){.lobo-adstrip-desktop{height:59px}.lobo-adstrip-desktop .lobo-adstrip-inner{transform:scale(.66);transform-origin:top center}}
+@media (max-width:480px){.lobo-adstrip-desktop{display:none}.lobo-adstrip-mobile{display:flex}.lobo-adstrip-inner-m{width:320px;height:50px;flex:0 0 auto}}
+</style>
+<div class="lobo-adstrip lobo-adstrip-desktop"><div class="lobo-adstrip-inner">
+<script type="text/javascript">
+atOptions = {'key' : '241bef3745df9b83ed4c41c75595623d','format' : 'iframe','height' : 90,'width' : 728,'params' : {}};
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/241bef3745df9b83ed4c41c75595623d"></script>
+</div></div>
+<div class="lobo-adstrip lobo-adstrip-mobile"><div class="lobo-adstrip-inner-m">
+<script type="text/javascript">
+atOptions = {'key' : '60965a643bd61658c93f894e445196d7','format' : 'iframe','height' : 50,'width' : 320,'params' : {}};
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/60965a643bd61658c93f894e445196d7"></script>
+</div></div>
+<header><nav><a class="brand" href="index.html"><img class="brandlogo" src="assets/lobo-app-icon.jpg" alt="Lobo Radio Network"></a><a class="tab" href="index.html"><span class="stname">Lobo Radio</span><span class="stlive">Network</span></a><a class="tab" href="mustang.html"><span class="stname">Mustang Dallas</span><span class="stlive">Listen Live 📻</span></a><a class="tab" href="tejano.html"><span class="stname">Tejano Ritmo</span><span class="stlive">Listen Live 📻</span></a><a class="tab" href="club.html"><span class="stname">Club Oak Lawn</span><span class="stlive">Listen Live 📻</span></a><a class="tab" href="tv.html"><span class="stname">Lobo TV</span><span class="stlive">Watch 📺</span></a><a class="tab active" href="choose-your-city.html">Choose Your City</a><a class="tab" href="apps.html"><span class="stname">Lobo Downloads</span><span class="stlive">Books &amp; Apps 📚</span></a><a class="tab" href="about.html"><span class="stname">About Us</span><span class="stlive">Our Story 📖</span></a><a class="tab" href="index.html#contact">Contact</a></nav></header>
+<div class="wrap">
+<h1 style="text-align:center">🐍 LOBO SNAKE</h1>
+<p style="text-align:center">The classic arcade snake, Lobo-style. Eat the gold, grow long, and don't bite your own tail — it speeds up as you grow. Play while you listen.</p>
+
+<div class="playerbox" id="sn-box">
+<h2 style="margin-top:0">🐍 Lobo Snake</h2>
+<p style="margin-top:0">Steer with the arrow keys, WASD, a swipe, or the pad. Every gold nugget is 10 points — and every nugget makes you longer and quicker.</p>
+<canvas id="sn-canvas" class="game" width="600" height="400"></canvas>
+<div id="sn-msg" class="gamemsg">Press START to play.</div>
+<div style="text-align:center;margin:6px 0">
+<button class="gbtn" data-dir="up" aria-label="Up">▲</button><br>
+<button class="gbtn" data-dir="left" aria-label="Left">◀</button><button class="gbtn" data-dir="down" aria-label="Down">▼</button><button class="gbtn" data-dir="right" aria-label="Right">▶</button>
+</div>
+<div style="text-align:center">
+<button id="sn-start" class="btn" style="cursor:pointer">START — Play Snake</button>
+<button id="sn-pause" class="btn" style="cursor:pointer">PAUSE</button>
+</div>
+<p id="sn-score" style="margin-bottom:0;text-align:center">Score: 0 · Best: — · Length: 3</p>
+</div>
+
+<p style="text-align:center;margin-top:22px">Hungry for more? The whole pack is in the <a href="choose-your-city.html"><strong>Lobo Arcade</strong></a> — a game for every station.</p>
+</div><p style="text-align:center"><a class="btn" href="https://www.patreon.com/cw/MustangDallas" target="_blank" rel="noopener">❤️ Support Us on Patreon</a></p>
+<footer><p>© 2026 Lobo Radio Network · Lobo Broadcasting Group · Dallas, Texas</p><p id="contact">Questions &amp; requests: <a href="mailto:info@loboradio.com">info@loboradio.com</a> · Sponsors: <a href="mailto:sponsors@loboradio.com">sponsors@loboradio.com</a> · Affiliates: <a href="mailto:affiliates@loboradio.com">affiliates@loboradio.com</a></p><p><a href="guestbook.html">✍️ Sign the Guest Book</a> — join the Founding Herd, first to hear about giveaways and launches. · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p></footer>
+<script>
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+  navigator.serviceWorker.register('./sw.js').catch(function(){});
+}
+</script>
+
+<script>
+(function(){
+  var cv=document.getElementById('sn-canvas'); if(!cv) return;
+  var ctx=cv.getContext('2d');
+  var COLS=30, ROWS=20, CELL=20;
+  var msg=document.getElementById('sn-msg'), scoreEl=document.getElementById('sn-score'),
+      startBtn=document.getElementById('sn-start'), pauseBtn=document.getElementById('sn-pause');
+  var snake, dir, dirQ, food, score, best=0, eaten, delay, timer=null;
+  var running=false, paused=false, over=true;
+  function showScore(){ scoreEl.textContent='Score: '+score+' · Best: '+(best?best:'—')+' · Length: '+(snake?snake.length:3); }
+  function placeFood(){
+    while(true){
+      var f={x:Math.floor(Math.random()*COLS), y:Math.floor(Math.random()*ROWS)}, hit=false;
+      for(var i=0;i<snake.length;i++){ if(snake[i].x===f.x&&snake[i].y===f.y){ hit=true; break; } }
+      if(!hit){ food=f; return; }
+    }
+  }
+  function draw(){
+    ctx.fillStyle='#0D1634'; ctx.fillRect(0,0,600,400);
+    ctx.strokeStyle='rgba(212,175,55,.07)'; ctx.lineWidth=1;
+    for(var x=1;x<COLS;x++){ ctx.beginPath(); ctx.moveTo(x*CELL+.5,0); ctx.lineTo(x*CELL+.5,400); ctx.stroke(); }
+    for(var y=1;y<ROWS;y++){ ctx.beginPath(); ctx.moveTo(0,y*CELL+.5); ctx.lineTo(600,y*CELL+.5); ctx.stroke(); }
+    // food — gold nugget with a glow
+    ctx.save();
+    ctx.shadowColor='#ffd95e'; ctx.shadowBlur=16;
+    ctx.fillStyle='#ffd95e';
+    ctx.beginPath(); ctx.arc(food.x*CELL+CELL/2, food.y*CELL+CELL/2, 7, 0, Math.PI*2); ctx.fill();
+    ctx.restore();
+    ctx.fillStyle='#fff3c4';
+    ctx.beginPath(); ctx.arc(food.x*CELL+CELL/2, food.y*CELL+CELL/2, 3, 0, Math.PI*2); ctx.fill();
+    // snake — gold, head brightest
+    for(var i=snake.length-1;i>=0;i--){
+      var s=snake[i];
+      ctx.fillStyle = i===0 ? '#ffe066' : (i%2 ? '#d4af37' : '#c9a227');
+      ctx.fillRect(s.x*CELL+1.5, s.y*CELL+1.5, CELL-3, CELL-3);
+    }
+    var h=snake[0];
+    ctx.fillStyle='#10101e';
+    var ex = dir.x!==0 ? 5 : 4, ey = dir.y!==0 ? 5 : 4;
+    ctx.fillRect(h.x*CELL+ (dir.x>0?12:4), h.y*CELL+ (dir.y>0?12:4), 3.5, 3.5);
+    ctx.fillRect(h.x*CELL+ (dir.x>0?12:4) + (dir.y!==0?7:0), h.y*CELL+ (dir.y>0?12:4) + (dir.x!==0?7:0), 3.5, 3.5);
+    if(over && !running){
+      ctx.fillStyle='rgba(5,5,20,.55)'; ctx.fillRect(0,0,600,400);
+      ctx.fillStyle='#e8c56a'; ctx.font='bold 44px Georgia, serif'; ctx.textAlign='center';
+      ctx.fillText('GAME OVER', 300, 178);
+      ctx.fillStyle='#f5f0dc'; ctx.font='22px Georgia, serif';
+      ctx.fillText('Final score: '+score, 300, 216);
+      ctx.font='17px Georgia, serif';
+      ctx.fillText('Press PLAY AGAIN to run it back', 300, 246);
+      ctx.textAlign='left';
+    }
+  }
+  function reset(){
+    snake=[{x:15,y:10},{x:14,y:10},{x:13,y:10}];
+    dir={x:1,y:0}; dirQ=null; score=0; eaten=0; delay=150;
+    placeFood(); over=false; paused=false; draw(); showScore();
+  }
+  function step(){
+    if(dirQ){ if(!(dirQ.x===-dir.x && dirQ.y===-dir.y)){ dir=dirQ; } dirQ=null; }
+    var head={x:snake[0].x+dir.x, y:snake[0].y+dir.y};
+    if(head.x<0||head.y<0||head.x>=COLS||head.y>=ROWS){ gameOver(); return; }
+    for(var i=0;i<snake.length-1;i++){ if(snake[i].x===head.x&&snake[i].y===head.y){ gameOver(); return; } }
+    snake.unshift(head);
+    if(head.x===food.x&&head.y===food.y){
+      eaten++; score+=10;
+      delay=Math.max(65, 150 - eaten*4);
+      placeFood();
+      msg.textContent = eaten%5===0 ? '🐍 '+eaten+' nuggets — picking up speed!' : '🪙 +10';
+    } else {
+      snake.pop();
+    }
+    draw(); showScore();
+  }
+  function loop(){
+    if(!running||paused) return;
+    step();
+    if(running) timer=setTimeout(loop, delay);
+  }
+  function gameOver(){
+    running=false; over=true;
+    if(timer){ clearTimeout(timer); timer=null; }
+    if(score>best) best=score;
+    draw(); showScore();
+    msg.textContent='💥 Game over! Final score: '+score+(score>=best&&score>0?' — new best!':'');
+    startBtn.textContent='PLAY AGAIN';
+    pauseBtn.textContent='PAUSE';
+  }
+  function start(){
+    reset();
+    running=true; paused=false;
+    msg.textContent='Go! Eat the gold — and mind your tail.';
+    startBtn.textContent='RESTART';
+    pauseBtn.textContent='PAUSE';
+    if(timer) clearTimeout(timer);
+    timer=setTimeout(loop, delay);
+  }
+  function togglePause(){
+    if(!running) return;
+    paused=!paused;
+    pauseBtn.textContent = paused ? 'RESUME' : 'PAUSE';
+    msg.textContent = paused ? '⏸ Paused. Hit RESUME when you\'re ready.' : 'Go!';
+    if(!paused){ if(timer) clearTimeout(timer); timer=setTimeout(loop, delay); }
+  }
+  startBtn.addEventListener('click',start);
+  pauseBtn.addEventListener('click',togglePause);
+  function setDir(x,y){ dirQ={x:x,y:y}; }
+  document.addEventListener('keydown',function(e){
+    var k=(e.key||'').toLowerCase();
+    var isDir = k==='arrowup'||k==='arrowdown'||k==='arrowleft'||k==='arrowright'||k==='w'||k==='a'||k==='s'||k==='d';
+    if(isDir && (running||paused)){
+      if(k==='arrowup'||k==='w') setDir(0,-1);
+      else if(k==='arrowdown'||k==='s') setDir(0,1);
+      else if(k==='arrowleft'||k==='a') setDir(-1,0);
+      else setDir(1,0);
+      e.preventDefault();
+    } else if((k===' '||k==='spacebar')){
+      if(over){ start(); e.preventDefault(); }
+      else if(running){ togglePause(); e.preventDefault(); }
+    }
+  });
+  var btns=document.querySelectorAll('#sn-box .gbtn');
+  for(var i=0;i<btns.length;i++){ (function(b){
+    b.addEventListener('click',function(){
+      var d=b.getAttribute('data-dir');
+      if(d==='up') setDir(0,-1); else if(d==='down') setDir(0,1);
+      else if(d==='left') setDir(-1,0); else setDir(1,0);
+    });
+  })(btns[i]); }
+  var tx=0, ty=0;
+  cv.addEventListener('touchstart',function(e){
+    var t=e.changedTouches[0]; tx=t.clientX; ty=t.clientY;
+  },{passive:true});
+  cv.addEventListener('touchmove',function(e){ if(running) e.preventDefault(); },{passive:false});
+  cv.addEventListener('touchend',function(e){
+    var t=e.changedTouches[0], dx=t.clientX-tx, dy=t.clientY-ty;
+    if(Math.max(Math.abs(dx),Math.abs(dy))<24) return;
+    if(Math.abs(dx)>Math.abs(dy)) setDir(dx>0?1:-1,0); else setDir(0,dy>0?1:-1);
+  },{passive:true});
+  // idle board
+  snake=[{x:15,y:10},{x:14,y:10},{x:13,y:10}];
+  dir={x:1,y:0}; score=0; placeFood(); over=false; draw(); showScore();
+})();
+</script>
+
+<script data-goatcounter="https://loboradio.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>
