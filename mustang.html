@@ -53,20 +53,23 @@ atOptions = {'key' : '60965a643bd61658c93f894e445196d7','format' : 'iframe','hei
 </style>
 <h2 style="margin-top:0">🎧 Listen Live</h2><div class="pts pts-xl"><iframe title="Mustang Dallas Live365 player" width="800" height="296" frameborder="0" loading="lazy" src="https://live365.com/embeds/v1/player/a87622?s=xl&m=dark&c=mp3"></iframe></div><br><a class="btn" href="https://live365.com/station/Mustang-Dallas-a87622">Open on Live365</a></div>
 <div class="playerbox"><h2 style="margin-top:0">Recently Played</h2><div class="pts pts-xl"><iframe title="Recently played songs on Mustang Dallas" width="800" height="296" frameborder="0" loading="lazy" src="https://live365.com/embeds/v1/played/a87622?s=xl&m=dark"></iframe></div></div>
-<div class="appblock" style="border:2px solid #d4af37;border-radius:12px;padding:18px;margin:18px auto;max-width:640px;text-align:center;background:rgba(212,175,55,.07)">
-<img src="assets/lobo-app-icon.jpg" alt="Lobo Radio app — medallion wolf logo" style="width:120px;height:120px;border-radius:24px">
-<h2 style="margin:8px 0 6px">📱 GET THE NEW LOBO RADIO APP!</h2>
-<p style="margin:6px 0"><strong>Mustang Dallas AND Tejano Ritmo in one app</strong> — switch stations with one tap, and it remembers where you left off.</p>
-<form class="dlgate" data-app="Lobo Radio App" data-apk="loboradio.apk" data-thanks="thanks-radio" style="margin:12px 0">
-<label style="display:block;margin-bottom:8px"><strong>📧 Get the download — join the update list:</strong></label>
-<p style="margin:4px 0 8px;font-size:.93em">Why your email? When this app gets updates, upgrades, and new features, we want you to hear it from us first. Leave your email and the download is yours — we’ll only write when there’s something new to tell you.</p>
-<input type="email" name="email" required placeholder="you@email.com" style="padding:10px;border-radius:8px;border:1px solid #999;width:70%;max-width:280px">
-<button class="btn" type="submit">Send me the download</button>
-<p style="margin:6px 0;font-size:.88em">We’ll only email you about app updates and station news. No spam, ever.</p>
-</form>
-<p id="thanks-radio" style="display:none;margin:12px 0">✅ <strong>You’re on the list!</strong> Your download should start — if not: <a class="btn" href="loboradio.apk" download>⬇️ Download the App — Free for Android</a></p>
-<p style="margin:6px 0;font-size:.92em">Tap the download, then open the file to install — your phone will offer a safety scan first (it passed Google Play Protect).</p>
-</div>
+<style>
+/* App cell — same design as the homepage app cells (Perry, Dec 7 2026):
+   compact clickable cell instead of the full app spiel + email form. */
+.appcell{display:block;flex:1 1 0;min-width:0;box-sizing:border-box;text-align:center;text-decoration:none;color:inherit;border:2px solid #d4af37;border-radius:12px;padding:12px 10px;background:rgba(212,175,55,.07)}
+.appcell:hover{background:rgba(212,175,55,.18)}
+.appcell img{width:92px;height:92px;border-radius:20px}
+.appcell img.appbanner{width:100%;height:auto;border-radius:8px}
+.appcell h3{font-size:16px;margin:8px 0 4px;color:#e8c56a}
+.appcell p{font-size:13.5px;line-height:1.4;margin:0 0 8px}
+.appcell .get{font-weight:bold;color:#e8c56a;font-size:14px}
+</style>
+<a class="appcell" href="apps.html" style="max-width:420px;margin:18px auto">
+<img src="assets/lobo-app-icon.jpg" alt="Lobo Radio app — medallion wolf logo">
+<h3>📱 The Lobo Radio App</h3>
+<p>Both stations in one app — one tap to switch.</p>
+<span class="get">Get the app →</span>
+</a>
 
 <div class="playerbox">
 <h2 style="margin-top:0">🎮 Play While You Listen</h2>
