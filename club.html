@@ -9,6 +9,9 @@ body.club .clublogo { display:block; margin:10px auto 18px; width:min(420px,88%)
 body.club .clubhero { display:flex; align-items:center; justify-content:center; gap:16px; margin:10px 0 18px; }
 body.club .clubhero .clublogo { margin:0; flex:0 0 auto; }
 body.club .sidepanel { flex:0 1 330px; width:100%; max-width:330px; aspect-ratio:1/1; object-fit:cover; border:3px solid #19c8ff; outline:3px solid #ff2e88; outline-offset:5px; border-radius:14px; box-shadow:0 0 28px rgba(25,200,255,.5), 0 0 60px rgba(255,46,136,.3); }
+body.club .clubhero .clublogo, body.club .sidepanel { animation:clubpulseimg 2.4s ease-in-out infinite; }
+@keyframes clubpulseimg { 0%,100% { box-shadow:0 0 0 4px #8a2be2, 0 0 24px rgba(255,46,136,.7), 0 0 48px rgba(255,46,136,.3); } 50% { box-shadow:0 0 0 4px #8a2be2, 0 0 55px rgba(255,46,136,1), 0 0 110px rgba(255,46,136,.55); } }
+@media (prefers-reduced-motion: reduce){ body.club .clubhero .clublogo, body.club .sidepanel { animation:none; } }
 @media (max-width:900px){ body.club .sidepanel { display:none; } }
 body.club .tagline { text-align:center; font-size:1.35em; font-weight:bold; color:#ffffff; text-shadow:0 0 10px rgba(25,200,255,.7); margin:2px 0 6px; }
 body.club .formatwords { text-align:center; font-size:1.15em; font-weight:bold; letter-spacing:3px; color:#19c8ff; margin:0 0 16px; }
