@@ -28,52 +28,31 @@ atOptions = {'key' : '60965a643bd61658c93f894e445196d7','format' : 'iframe','hei
 <img class="medallion" src="assets/mustang-medallion-clear.png" alt="Mustang Dallas logo — your country star 24/7">
 <h1>MUSTANG DALLAS</h1>
 <p><strong>Your Country Star 24/7.</strong> Mustang Dallas plays the legends the way they deserve to be heard — George Jones, Patsy Cline, Dolly Parton, Merle Haggard — alongside the independent artists carrying country forward today: Ariel Franz, Cooper Alan, Lizziy G, Britnee Kellogg, and Cole Phillips.</p>
-<div class="duo">
-<div class="playerbox"><h2 style="margin-top:0">🎧 Listen Live</h2><div class="l365 l365-player"><iframe title="Mustang Dallas Live365 player" width="450" height="316" frameborder="0" loading="lazy" src="https://live365.com/embeds/v1/player/a87622?s=md&m=dark&c=mp3"></iframe></div><br><a class="btn" href="https://live365.com/station/Mustang-Dallas-a87622">Open on Live365</a></div>
-<div class="playerbox"><h2 style="margin-top:0">Recently Played</h2><div class="l365 l365-played"><iframe title="Recently played songs on Mustang Dallas" width="450" height="511" frameborder="0" loading="lazy" src="https://live365.com/embeds/v1/played/a87622?s=md&m=dark"></iframe></div></div>
-</div>
-<div class="playerbox ptest" style="max-width:860px;margin:26px auto;text-align:center">
+<div class="playerbox">
 <style>
-/* Player-test responsive scalers (Perry, Dec 7 2026): the native-size test
-   players (450/600/800px wide) scale down proportionally on small screens
-   so every size fits a phone with no sideways scrolling and no clipping.
-   Each wrapper is exactly the scaled size, so page flow stays tight and
-   nothing overlaps the next size. Desktop rendering is unchanged. */
-.ptest{box-sizing:border-box}
+/* Final player layout (Perry's verdict, Dec 7 2026): SIZE 4 — XL WIDE won
+   the player test. The player sits stacked over the recently-played list —
+   both the wide 800x296 Live365 embeds, no more side-by-side columns.
+   The wrappers below are the same responsive scalers Perry verified on
+   his phone (Firefox and Brave) during the test: the 800px-wide embeds
+   scale down proportionally on small screens, each wrapper exactly the
+   scaled size, so there is no sideways scrolling, no clipping and no
+   overlap. Desktop renders at the native 800x296, centered. */
 .pts{margin:0 auto;overflow:hidden;border-radius:8px}
 .pts iframe{border:0;display:block;transform-origin:top left}
-.pts-md{width:450px;height:316px}
-.pts-lg{width:600px;height:336px}
 .pts-xl{width:800px;height:296px}
-@media (max-width:920px){.ptest{max-width:100%!important}}
 @media (max-width:884px){.pts-xl{width:744px;height:275px}.pts-xl iframe{transform:scale(.93)}}
 @media (max-width:836px){.pts-xl{width:672px;height:249px}.pts-xl iframe{transform:scale(.84)}}
 @media (max-width:764px){.pts-xl{width:592px;height:219px}.pts-xl iframe{transform:scale(.74)}}
-@media (max-width:684px){.pts-xl{width:512px;height:189px}.pts-xl iframe{transform:scale(.64)}.pts-lg{width:504px;height:282px}.pts-lg iframe{transform:scale(.84)}}
+@media (max-width:684px){.pts-xl{width:512px;height:189px}.pts-xl iframe{transform:scale(.64)}}
 @media (max-width:604px){.pts-xl{width:432px;height:160px}.pts-xl iframe{transform:scale(.54)}}
-@media (max-width:594px){.pts-lg{width:426px;height:239px}.pts-lg iframe{transform:scale(.71)}}
-@media (max-width:534px){.pts-md{width:356px;height:250px}.pts-md iframe{transform:scale(.79)}}
 @media (max-width:524px){.pts-xl{width:368px;height:136px}.pts-xl iframe{transform:scale(.46)}}
-@media (max-width:516px){.pts-lg{width:354px;height:198px}.pts-lg iframe{transform:scale(.59)}}
 @media (max-width:460px){.pts-xl{width:312px;height:115px}.pts-xl iframe{transform:scale(.39)}}
-@media (max-width:444px){.pts-lg{width:294px;height:165px}.pts-lg iframe{transform:scale(.49)}.pts-md{width:297px;height:209px}.pts-md iframe{transform:scale(.66)}}
 @media (max-width:404px){.pts-xl{width:248px;height:92px}.pts-xl iframe{transform:scale(.31)}}
-@media (max-width:384px){.pts-lg{width:252px;height:141px}.pts-lg iframe{transform:scale(.42)}.pts-md{width:252px;height:177px}.pts-md iframe{transform:scale(.56)}}
-@media (max-width:340px){.pts-xl{width:224px;height:83px}.pts-xl iframe{transform:scale(.28)}.pts-lg{width:216px;height:121px}.pts-lg iframe{transform:scale(.36)}.pts-md{width:216px;height:152px}.pts-md iframe{transform:scale(.48)}.ptest .l365{width:225px}.ptest .l365 iframe{transform:scale(.5)}.ptest .l365-player{height:158px}}
+@media (max-width:340px){.pts-xl{width:224px;height:83px}.pts-xl iframe{transform:scale(.28)}}
 </style>
-
-<h2 style="margin-top:0">🎧 PLAYER TEST — PICK YOUR FAVORITE SIZE</h2>
-<p><strong>Temporary test:</strong> the same Mustang Dallas player in three sizes, so Perry can pick a favorite. The main player at the top of the page stays just as it is.</p>
-<h3 style="margin-bottom:6px">SIZE 1 — SMALL</h3>
-<div class="l365 l365-player"><iframe title="Mustang Dallas Live365 player — test size 1 (small)" width="450" height="316" frameborder="0" loading="lazy" src="https://live365.com/embeds/v1/player/a87622?s=md&m=dark&c=mp3"></iframe></div>
-<h3 style="margin-bottom:6px">SIZE 2 — MEDIUM</h3>
-<div class="pts pts-md"><iframe title="Mustang Dallas Live365 player — test size 2 (medium)" width="450" height="316" frameborder="0" loading="lazy" src="https://live365.com/embeds/v1/player/a87622?s=md&m=dark&c=mp3"></iframe></div>
-<h3 style="margin-bottom:6px">SIZE 3 — LARGE</h3>
-<div class="pts pts-lg"><iframe title="Mustang Dallas Live365 player — test size 3 (large)" width="600" height="336" frameborder="0" loading="lazy" src="https://live365.com/embeds/v1/player/a87622?s=lg&m=dark&c=mp3"></iframe></div>
-<h3 style="margin-bottom:6px">SIZE 4 — XL WIDE</h3>
-<div class="pts pts-xl"><iframe title="Mustang Dallas Live365 player — test size 4 (XL wide)" width="800" height="296" frameborder="0" loading="lazy" src="https://live365.com/embeds/v1/player/a87622?s=xl&m=dark&c=mp3"></iframe></div>
-</div>
-
+<h2 style="margin-top:0">🎧 Listen Live</h2><div class="pts pts-xl"><iframe title="Mustang Dallas Live365 player" width="800" height="296" frameborder="0" loading="lazy" src="https://live365.com/embeds/v1/player/a87622?s=xl&m=dark&c=mp3"></iframe></div><br><a class="btn" href="https://live365.com/station/Mustang-Dallas-a87622">Open on Live365</a></div>
+<div class="playerbox"><h2 style="margin-top:0">Recently Played</h2><div class="pts pts-xl"><iframe title="Recently played songs on Mustang Dallas" width="800" height="296" frameborder="0" loading="lazy" src="https://live365.com/embeds/v1/played/a87622?s=xl&m=dark"></iframe></div></div>
 <div class="appblock" style="border:2px solid #d4af37;border-radius:12px;padding:18px;margin:18px auto;max-width:640px;text-align:center;background:rgba(212,175,55,.07)">
 <img src="assets/lobo-app-icon.jpg" alt="Lobo Radio app — medallion wolf logo" style="width:120px;height:120px;border-radius:24px">
 <h2 style="margin:8px 0 6px">📱 GET THE NEW LOBO RADIO APP!</h2>
