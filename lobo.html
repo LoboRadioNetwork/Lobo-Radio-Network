@@ -97,20 +97,46 @@ atOptions = {'key' : '60965a643bd61658c93f894e445196d7','format' : 'iframe','hei
   /* ===== TO BE WIRED: form endpoint (Formspree). Empty = mailto fallback. ===== */
   var LOBO_FORM_ENDPOINT = "https://formspree.io/f/myejvwlj"; /* Lobo's own dedicated Formspree form, 'Lobo Website Chat' — submissions email info@loboradio.com */
   var LOBO_DESK_EMAIL = "info@loboradio.com";
+  var LOBO_LOG_ENDPOINT = "https://formspree.io/f/xdezjgjk"; /* 'Lobo Chat Log' form — one transcript per conversation, emails info@loboradio.com */
 
   var K = window.LOBO_KNOWLEDGE || null;   /* demo.html injects it inline */
   var lang = "en";
-  var state = { mode:"idle", req:{}, fb:{}, misses:0 };
+  var state = { mode:"idle", req:{}, fb:{}, misses:0, tx:[], flags:[], logSent:false, idleTimer:null };
   var els = {};
   ["lobo-btn","lobo-panel","lobo-log","lobo-quick","lobo-form","lobo-input","lobo-disclosure"].forEach(function(id){ els[id]=document.getElementById(id); });
 
   function esc(s){ return s.replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
   function linkify(t){ return esc(t).replace(/(https?:\/\/[^\s]+)/g,'<a href="$1" target="_blank" rel="noopener">$1</a>').replace(/([\w.+-]+@[\w-]+\.[\w.]+)/g,'<a href="mailto:$1">$1</a>'); }
-  function bot(t){ var d=document.createElement("div"); d.className="lobo-msg bot"; d.innerHTML=linkify(t); els["lobo-log"].appendChild(d); scroll(); }
-  function user(t){ var d=document.createElement("div"); d.className="lobo-msg user"; d.textContent=t; els["lobo-log"].appendChild(d); scroll(); }
+  function bot(t){ var d=document.createElement("div"); d.className="lobo-msg bot"; d.innerHTML=linkify(t); els["lobo-log"].appendChild(d); state.tx.push("Lobo: "+t); scroll(); }
+  function user(t){ var d=document.createElement("div"); d.className="lobo-msg user"; d.textContent=t; els["lobo-log"].appendChild(d); state.tx.push("Visitor: "+t); scanFlags(t); if(state.logSent){ state.logSent=false; } armIdle(); scroll(); }
   function scroll(){ els["lobo-log"].scrollTop = els["lobo-log"].scrollHeight; }
   function quick(btns){ var q=els["lobo-quick"]; q.innerHTML=""; btns.forEach(function(b){ var btn=document.createElement("button"); btn.type="button"; btn.className="lobo-qbtn"; btn.textContent=b.label; btn.addEventListener("click",function(){ b.fn(); }); q.appendChild(btn); }); }
   function t(en,es){ return lang==="es" ? es : en; }
+
+  /* ===== Conversation log + crazy-talk flag (Perry, Dec 30) =====
+     Every conversation is kept in memory; when the visitor closes the
+     chat (or leaves the page, or goes quiet for 2 minutes), the full
+     transcript is posted in the background to the Lobo Chat Log form,
+     which emails it to the station mailbox. Visitor language matching
+     the flag list marks the email subject with a warning so flagged
+     conversations can be spotted at a glance. */
+  var FLAG_WORDS=["fuck","fucking","shit","bitch","asshole","bastard","motherfucker","bullshit","dickhead","whore","slut","faggot","nigger","nigga","retard","kill you","kill yourself","i'll kill","i will kill","burn your","shut the fuck up","suck my","go to hell","damn you"];
+  function scanFlags(txt){
+    var low=" "+txt.toLowerCase()+" ";
+    FLAG_WORDS.forEach(function(w){ if(low.indexOf(w)>-1 && state.flags.indexOf(w)===-1) state.flags.push(w); });
+    var letters=txt.replace(/[^A-Za-z]/g,"");
+    if(letters.length>=12){ var up=txt.replace(/[^A-Z]/g,"").length; if(up/letters.length>0.8 && state.flags.indexOf("ALL-CAPS shouting")===-1) state.flags.push("ALL-CAPS shouting"); }
+  }
+  function armIdle(){ if(state.idleTimer) clearTimeout(state.idleTimer); state.idleTimer=setTimeout(flushLog, 120000); }
+  function flushLog(){
+    if(!state.tx.length || state.logSent) return;
+    state.logSent=true;
+    var flagged=state.flags.length>0;
+    var payload={ _subject:(flagged?"\u26A0 FLAGGED Lobo chat log":"Lobo chat log")+" \u2014 "+location.pathname,
+      page:location.href, flagged: flagged? state.flags.join(", ") : "none",
+      transcript: state.tx.join("\n") };
+    try{ fetch(LOBO_LOG_ENDPOINT,{method:"POST",headers:{"Accept":"application/json","Content-Type":"application/json"},body:JSON.stringify(payload),keepalive:true}).catch(function(){}); }catch(e){}
+  }
 
   function mainMenu(){
     state.mode="idle"; state.misses=0;
@@ -244,13 +270,14 @@ atOptions = {'key' : '60965a643bd61658c93f894e445196d7','format' : 'iframe','hei
   }
 
   function greet(){
-    els["lobo-disclosure"].textContent = t(K.identity.disclosure_en, K.identity.disclosure_es);
+    els["lobo-disclosure"].textContent = t(K.identity.disclosure_en, K.identity.disclosure_es) + t(" Chats may be kept for training and safety."," Los chats pueden guardarse para entrenamiento y seguridad.");
     bot(t(K.identity.greeting_en, K.identity.greeting_es));
     mainMenu();
   }
 
   els["lobo-btn"].addEventListener("click", function(){
     var p=els["lobo-panel"]; p.classList.toggle("open");
+    if(!p.classList.contains("open")){ flushLog(); }
     if(p.classList.contains("open") && !els["lobo-log"].children.length){
       if(K){ greet(); }
       else {
@@ -259,6 +286,7 @@ atOptions = {'key' : '60965a643bd61658c93f894e445196d7','format' : 'iframe','hei
       }
     }
   });
+  window.addEventListener("pagehide", flushLog);
   els["lobo-form"].addEventListener("submit", function(e){
     e.preventDefault();
     var v=els["lobo-input"].value.trim(); if(!v) return;
