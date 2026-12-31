@@ -220,7 +220,7 @@ document.querySelectorAll('form.dlgate').forEach(function(f){
         if (a) { a.setAttribute('href', apk); a.click(); }
       }
     }
-    fetch('https://formspree.io/f/mqppnlyv', {method:'POST', headers:{'Accept':'application/json','Content-Type':'application/json'},
+    fetch('https://formspree.io/f/myejvwlj', {method:'POST', headers:{'Accept':'application/json','Content-Type':'application/json'},
       body: JSON.stringify({email: email, app: f.getAttribute('data-app')})})
       .then(function(){ show(); }).catch(function(){ show(); });
   });
