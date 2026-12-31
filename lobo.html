@@ -209,9 +209,14 @@ atOptions = {'key' : '60965a643bd61658c93f894e445196d7','format' : 'iframe','hei
   }
 
   function looksSpanish(txt){
-    var esWords=["hola","escuchar","quiero","cancion","canción","musica","música","peticion","petición","artista","enviar","gracias","donde","cómo","como ","estacion","estación"];
+    var esWords=["hola","escuchar","quiero","cancion","canción","musica","música","peticion","petición","artista","enviar","gracias","donde","cómo","como ","estacion","estación","qué","quién","quien","cuál","cuándo","por qué","buenas","buenos","tocan","ponen","sobre la","para la","para el"];
     var low=" "+txt.toLowerCase()+" ";
-    return esWords.some(function(w){ return low.indexOf(w)>-1; }) || /[áéíóúñ¿¡]/.test(txt);
+    return esWords.some(function(w){ return low.indexOf(w)>-1; }) || /[¿¡]/.test(txt);
+  }
+  function looksEnglish(txt){
+    var enWords=[" the "," who "," what "," tell "," about "," do you "," is "," are "," play "," song "," songs "," please "," thanks "," thank "," how "," when "," where "," can "," does "," did "];
+    var low=" "+txt.toLowerCase()+" ";
+    return enWords.some(function(w){ return low.indexOf(w)>-1; });
   }
   function matchIntent(txt){
     var low=" "+txt.toLowerCase()+" ";
@@ -224,7 +229,7 @@ atOptions = {'key' : '60965a643bd61658c93f894e445196d7','format' : 'iframe','hei
 
   function handle(text){
     user(text);
-    if(looksSpanish(text)) lang="es";
+    if(looksSpanish(text)) lang="es"; else if(looksEnglish(text)) lang="en";
     /* in-flow answers */
     if(state.mode==="req_artist"){ state.req.artist=text; state.mode="req_song"; bot(t("And the song title?", "¿Y el título de la canción?")); return; }
     if(state.mode==="req_song"){ state.req.song=text; state.mode="req_name"; bot(t("Last thing — your name for a shout-out? (Type 'skip' if you'd rather not.)","Por último — ¿tu nombre para un saludo al aire? (Escribe 'saltar' si prefieres no.)")); return; }
