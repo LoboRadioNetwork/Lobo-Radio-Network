@@ -344,6 +344,25 @@
     "marisol vega",
     "marisol"
    ]
+  },
+  {
+   "name": "Alaska Thunderfuck",
+   "keywords": [
+    "alaska thunderfuck",
+    "alaska",
+    "thunderfuck",
+    "alaska 5000",
+    "justin honard"
+   ],
+   "aliases": [
+    "alaska thunderfuck",
+    "alaska",
+    "thunderfuck",
+    "alaska 5000",
+    "justin honard"
+   ],
+   "answer_en": "Alaska Thunderfuck 5000 — born Justin Andrew Honard on March 6, 1985, in Erie, Pennsylvania — is a drag queen and recording artist. She was runner-up on RuPaul's Drag Race season 5 in 2013, then came back and won All Stars season 2 in 2016, winning four challenges on the way to the crown. Her name comes from Alaskan Thunderfuck, a cannabis strain, and her persona is an alien from the planet Glamtr0n — 'Hieeee!' is her signature greeting. She records music (the albums 'Anus,' 'Poundcake,' and 'Vagina'), is one of the AAA Girls with Willam and Courtney Act, and co-hosts the 'Race Chaser' podcast with Willam. Her memoir is 'My Name's Yours, What's Alaska?' (2021).",
+   "answer_es": "Alaska Thunderfuck 5000 — nacida Justin Andrew Honard el 6 de marzo de 1985 en Erie, Pennsylvania — es una drag queen y artista discográfica. Fue finalista de la temporada 5 de RuPaul's Drag Race en 2013 y ganó All Stars 2 en 2016, con cuatro retos ganados camino a la corona. Su nombre viene de Alaskan Thunderfuck, una variedad de cannabis, y su personaje es una alienígena del planeta Glamtr0n — su saludo famoso es 'Hieeee!'. Ha grabado los álbumes 'Anus', 'Poundcake' y 'Vagina', forma parte de las AAA Girls con Willam y Courtney Act, y co-conduce el podcast 'Race Chaser' con Willam. Su libro de memorias es 'My Name's Yours, What's Alaska?' (2021)."
   }
  ],
  "requests": {
@@ -402,5 +421,5 @@
   "email": "music@loboradio.com"
  },
  "updated": "2026-12-30",
- "version": "1.6.1 — December 30, 2026 (lookup fix: keywords/aliases unified on all entries)"
+ "version": "1.7 — December 30, 2026 (Alaska Thunderfuck added on Perry's test)"
 }
