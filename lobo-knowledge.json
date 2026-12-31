@@ -131,7 +131,10 @@
    "keywords": [
     "gia gunn"
    ],
-   "name": "Gia Gunn"
+   "name": "Gia Gunn",
+   "aliases": [
+    "gia gunn"
+   ]
   },
   {
    "answer_en": "Delta Work is the stage name of Gabriel Villarreal — drag performer, stylist, and an Emmy winner. She competed on RuPaul's Drag Race season 3 in 2011, then became RuPaul's personal wig stylist for seasons 9 through 11 — and took home the 2018 Primetime Emmy for Outstanding Hairstyling for her season 10 work, the first Drag Race alum ever to win an Emmy. Today she hosts the podcast Very Delta. Another queen right in Club Oak Lawn's orbit — the Dollhouse crowd knows her well.",
@@ -139,7 +142,10 @@
    "keywords": [
     "delta work"
    ],
-   "name": "Delta Work"
+   "name": "Delta Work",
+   "aliases": [
+    "delta work"
+   ]
   },
   {
    "answer_en": "Brooks & Dunn are the best-selling country duo of all time — Kix Brooks of Shreveport, Louisiana, and Ronnie Dunn of Coleman, Texas, paired in 1990 by Arista Nashville's Tim DuBois. Their 1991 debut, Brand New Man, opened with four straight number-one singles: the title track, 'My Next Broken Heart,' 'Neon Moon,' and 'Boot Scootin' Boogie,' which set off a national line-dance craze. Twenty number ones in all, the most CMA Awards of any act in history, a 2019 induction into the Country Music Hall of Fame — and the CMA's Willie Nelson Lifetime Achievement Award in November 2026. They split in 2010, reunited in 2015, and their 'Red Dirt Road' is practically a mission statement for Mustang Dallas.",
@@ -148,7 +154,11 @@
     "brooks & dunn",
     "brooks and dunn"
    ],
-   "name": "Brooks & Dunn"
+   "name": "Brooks & Dunn",
+   "aliases": [
+    "brooks & dunn",
+    "brooks and dunn"
+   ]
   },
   {
    "answer_en": "Mustang Dallas is our country station — 'Your Country Star.' Red Dirt and real country: the legends who built it, plus today's independent artists we play in main rotation, like Ariel Franz, Cooper Alan, Britnee Kellogg, and The Martin Boys. No pop-country gloss — real voices, real instruments, music you can dance to. It streams free, 24/7, right here on its station page or on Live365.",
@@ -156,7 +166,10 @@
    "keywords": [
     "mustang dallas"
    ],
-   "name": "Mustang Dallas"
+   "name": "Mustang Dallas",
+   "aliases": [
+    "mustang dallas"
+   ]
   },
   {
    "answer_en": "Tejano Ritmo is our Tejano station — all Spanish, all the time, with more than 300 songs in the library and the voices of Ramiro Cantú and Marisol Vega. Conjunto, orquesta, and today's independent Tejano talent — JMobile's 'Mi Orgullo' is in main rotation — plus La Cocina, our recipe corner. #QueVivaElTejano. It streams free, 24/7, on its station page or on Live365.",
@@ -164,7 +177,10 @@
    "keywords": [
     "tejano ritmo"
    ],
-   "name": "Tejano Ritmo"
+   "name": "Tejano Ritmo",
+   "aliases": [
+    "tejano ritmo"
+   ]
   },
   {
    "answer_en": "Club Oak Lawn is our EDM and dance station, broadcasting from Oak Lawn, Dallas — anthem energy around the clock. The week at the Club: The Dollhouse takes over Wednesday nights at 9 with the queens, Christian EDM lifts Sunday mornings, Haus der Herren is building its Monday-night house, and our British Invasion brings the UK's best indie EDM — DJ Wikka and DJ Bill Bennett. It streams free, 24/7, on its station page or on Live365.",
@@ -172,7 +188,10 @@
    "keywords": [
     "club oak lawn"
    ],
-   "name": "Club Oak Lawn"
+   "name": "Club Oak Lawn",
+   "aliases": [
+    "club oak lawn"
+   ]
   },
   {
    "answer_en": "The Lobo Radio Network is home to three Dallas stations — Mustang Dallas (country), Tejano Ritmo (all-Spanish Tejano), and Club Oak Lawn (EDM) — with two more on the way: Vibe Dallas arrives March 2027, and 80's Rewind Dallas after that. We're part of Lobo Broadcasting Group, Inc., run by Perry Sanders and station manager Jett Morgan. Every station streams free, 24/7.",
@@ -181,21 +200,31 @@
     "lobo radio network",
     "lobo radio"
    ],
-   "name": "Lobo Radio Network"
+   "name": "Lobo Radio Network",
+   "aliases": [
+    "lobo radio network",
+    "lobo radio"
+   ]
   },
   {
    "name": "Ariel Franz",
    "aliases": [
     "ariel franz"
    ],
-   "answer_en": "Ariel Franz is one of Mustang Dallas's own independent artists — a young country singer from Arizona who's been singing since she was four. Producer Curt Ryle heard her during the 2023 Josie Music Awards weekend, and four days later they had an album's worth of songs. Her EP 'Dust on My Heart' carries 'Pushing Up Daisies' — the first request Mustang Dallas ever took — and 'I Speak Jesus,' the first of her songs we played. She's one of the station's two gospel voices, too."
+   "answer_en": "Ariel Franz is one of Mustang Dallas's own independent artists — a young country singer from Arizona who's been singing since she was four. Producer Curt Ryle heard her during the 2023 Josie Music Awards weekend, and four days later they had an album's worth of songs. Her EP 'Dust on My Heart' carries 'Pushing Up Daisies' — the first request Mustang Dallas ever took — and 'I Speak Jesus,' the first of her songs we played. She's one of the station's two gospel voices, too.",
+   "keywords": [
+    "ariel franz"
+   ]
   },
   {
    "name": "Cooper Alan",
    "aliases": [
     "cooper alan"
    ],
-   "answer_en": "Cooper Alan is an independent country artist and one of Mustang Dallas's featured artists — we've got twenty of his tracks in the library, including 'Winston-Salem.' Perry bought his album himself; around here he's not a fan package, he's family — an artist we play because the music earns it."
+   "answer_en": "Cooper Alan is an independent country artist and one of Mustang Dallas's featured artists — we've got twenty of his tracks in the library, including 'Winston-Salem.' Perry bought his album himself; around here he's not a fan package, he's family — an artist we play because the music earns it.",
+   "keywords": [
+    "cooper alan"
+   ]
   },
   {
    "name": "Britnee Kellogg",
@@ -204,7 +233,12 @@
     "britnee",
     "kellogg"
    ],
-   "answer_en": "Britnee Kellogg is an independent country artist on Mustang Dallas — her album 'She's Come a Long Way' is in play here, she sold out Chief's on Broadway in Nashville, and she packed her Fort Worth show in December 2026. We asked her for more music for main rotation, she answered right away, and more of her tracks are on the way to the station."
+   "answer_en": "Britnee Kellogg is an independent country artist on Mustang Dallas — her album 'She's Come a Long Way' is in play here, she sold out Chief's on Broadway in Nashville, and she packed her Fort Worth show in December 2026. We asked her for more music for main rotation, she answered right away, and more of her tracks are on the way to the station.",
+   "keywords": [
+    "britnee kellogg",
+    "britnee",
+    "kellogg"
+   ]
   },
   {
    "name": "The Martin Boys",
@@ -214,14 +248,23 @@
     "micah martin",
     "macauley martin"
    ],
-   "answer_en": "The Martin Boys are brothers Micah and Macauley Martin, a country duo from Woodstock, New Brunswick, Canada — runners-up on Canada's Got Talent season 5 in 2025. Their album 'Call You a Country Boy' plays on Mustang Dallas, and as far as anyone can find, we're their only airplay in the United States — a fact this station is quietly proud of."
+   "answer_en": "The Martin Boys are brothers Micah and Macauley Martin, a country duo from Woodstock, New Brunswick, Canada — runners-up on Canada's Got Talent season 5 in 2025. Their album 'Call You a Country Boy' plays on Mustang Dallas, and as far as anyone can find, we're their only airplay in the United States — a fact this station is quietly proud of.",
+   "keywords": [
+    "martin boys",
+    "the martin boys",
+    "micah martin",
+    "macauley martin"
+   ]
   },
   {
    "name": "Cole Phillips",
    "aliases": [
     "cole phillips"
    ],
-   "answer_en": "Cole Phillips is an independent country artist on Mustang Dallas — you may know his 'Uno Dos Equis.' He rode our In the Country Mix board at Christmas 2026, and his music's in the Mustang library."
+   "answer_en": "Cole Phillips is an independent country artist on Mustang Dallas — you may know his 'Uno Dos Equis.' He rode our In the Country Mix board at Christmas 2026, and his music's in the Mustang library.",
+   "keywords": [
+    "cole phillips"
+   ]
   },
   {
    "name": "Lizzy G",
@@ -229,7 +272,11 @@
     "lizzy g",
     "lizzyg"
    ],
-   "answer_en": "Lizzy G — she brands it LizzyG, one word — is a Southern Gospel and Christian country singer from Jonesboro, Arkansas, on Grace Nashville Records. Her albums 'It's All About You, Lord,' 'Lord, It's the Journey,' and 'Love Like the Rain' are in the Mustang Dallas library, and she's one of the station's two gospel voices."
+   "answer_en": "Lizzy G — she brands it LizzyG, one word — is a Southern Gospel and Christian country singer from Jonesboro, Arkansas, on Grace Nashville Records. Her albums 'It's All About You, Lord,' 'Lord, It's the Journey,' and 'Love Like the Rain' are in the Mustang Dallas library, and she's one of the station's two gospel voices.",
+   "keywords": [
+    "lizzy g",
+    "lizzyg"
+   ]
   },
   {
    "name": "JMobile",
@@ -238,7 +285,11 @@
     "joey lawrence"
    ],
    "answer_en": "JMobile is Joey Lawrence, a Tejano recording artist from San Antonio, Texas. His singles 'Mi Orgullo' and 'San Antonio, Mi Tierra' are in Tejano Ritmo's main rotation, and he sat down with the station for a voice-note interview in December 2026 — a real artist building a real relationship with the station.",
-   "answer_es": "JMobile es Joey Lawrence, artista tejano de San Antonio, Texas. Sus sencillos «Mi Orgullo» y «San Antonio, Mi Tierra» suenan en la rotación principal de Tejano Ritmo, y en diciembre de 2026 grabó una entrevista por notas de voz con la estación."
+   "answer_es": "JMobile es Joey Lawrence, artista tejano de San Antonio, Texas. Sus sencillos «Mi Orgullo» y «San Antonio, Mi Tierra» suenan en la rotación principal de Tejano Ritmo, y en diciembre de 2026 grabó una entrevista por notas de voz con la estación.",
+   "keywords": [
+    "jmobile",
+    "joey lawrence"
+   ]
   },
   {
    "name": "DJ Wikka",
@@ -247,7 +298,12 @@
     "wikka",
     "penny whitaker"
    ],
-   "answer_en": "DJ Wikka is Penny Whitaker, a producer from Devon, England. Her tracks 'Rule My Soul' — out January 7, 2027 — plus 'Saturday Night,' 'Weekend Warriors,' and 'Coolest Mother Dancer' are in rotation on Club Oak Lawn in our Indie Imports category. She's part of Club Oak Lawn's British Invasion."
+   "answer_en": "DJ Wikka is Penny Whitaker, a producer from Devon, England. Her tracks 'Rule My Soul' — out January 7, 2027 — plus 'Saturday Night,' 'Weekend Warriors,' and 'Coolest Mother Dancer' are in rotation on Club Oak Lawn in our Indie Imports category. She's part of Club Oak Lawn's British Invasion.",
+   "keywords": [
+    "dj wikka",
+    "wikka",
+    "penny whitaker"
+   ]
   },
   {
    "name": "DJ Bill Bennett",
@@ -255,7 +311,11 @@
     "dj bill bennett",
     "bill bennett"
    ],
-   "answer_en": "DJ Bill Bennett is a London DJ and producer whose London Sessions ride on Club Oak Lawn. His 2026 collection 'The Greatest Hits,' on Polaris Records, rounds up sixteen tracks — 'Fame,' 'Breakaway,' 'Forever Young,' and more. He's a pillar of Club Oak Lawn's British Invasion."
+   "answer_en": "DJ Bill Bennett is a London DJ and producer whose London Sessions ride on Club Oak Lawn. His 2026 collection 'The Greatest Hits,' on Polaris Records, rounds up sixteen tracks — 'Fame,' 'Breakaway,' 'Forever Young,' and more. He's a pillar of Club Oak Lawn's British Invasion.",
+   "keywords": [
+    "dj bill bennett",
+    "bill bennett"
+   ]
   },
   {
    "name": "Ramiro Cantú",
@@ -265,7 +325,12 @@
     "ramiro"
    ],
    "answer_en": "Ramiro Cantú is one of the two voices of Tejano Ritmo — an on-air host of the station, all in Spanish, signing off with #QueVivaElTejano. If you're listening to Tejano Ritmo, Ramiro is one of the voices guiding you through the conjunto, the orquestas, and today's independent Tejano talent.",
-   "answer_es": "Ramiro Cantú es una de las dos voces de Tejano Ritmo — locutor de la estación, todo en español, con la despedida #QueVivaElTejano. Si estás escuchando Tejano Ritmo, Ramiro es una de las voces que te acompañan entre el conjunto, las orquestas y el talento tejano independiente de hoy."
+   "answer_es": "Ramiro Cantú es una de las dos voces de Tejano Ritmo — locutor de la estación, todo en español, con la despedida #QueVivaElTejano. Si estás escuchando Tejano Ritmo, Ramiro es una de las voces que te acompañan entre el conjunto, las orquestas y el talento tejano independiente de hoy.",
+   "keywords": [
+    "ramiro cantú",
+    "ramiro cantu",
+    "ramiro"
+   ]
   },
   {
    "name": "Marisol Vega",
@@ -274,7 +339,11 @@
     "marisol"
    ],
    "answer_en": "Marisol Vega is one of the two voices of Tejano Ritmo — an on-air host of the station alongside Ramiro Cantú. Her family's recipes are the heart of La Cocina, the station's recipe corner — her mother's Latin sauces are station legend.",
-   "answer_es": "Marisol Vega es una de las dos voces de Tejano Ritmo — locutora de la estación junto a Ramiro Cantú. Las recetas de su familia son el corazón de La Cocina, el rincón de recetas de la estación — las salsas latinas de su madre son leyenda en la casa."
+   "answer_es": "Marisol Vega es una de las dos voces de Tejano Ritmo — locutora de la estación junto a Ramiro Cantú. Las recetas de su familia son el corazón de La Cocina, el rincón de recetas de la estación — las salsas latinas de su madre son leyenda en la casa.",
+   "keywords": [
+    "marisol vega",
+    "marisol"
+   ]
   }
  ],
  "requests": {
@@ -333,5 +402,5 @@
   "email": "music@loboradio.com"
  },
  "updated": "2026-12-30",
- "version": "1.6 — December 30, 2026 (Tejano voices added)"
+ "version": "1.6.1 — December 30, 2026 (lookup fix: keywords/aliases unified on all entries)"
 }

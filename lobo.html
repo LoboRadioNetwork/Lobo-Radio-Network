@@ -257,7 +257,7 @@ atOptions = {'key' : '60965a643bd61658c93f894e445196d7','format' : 'iframe','hei
     if(intent==="sponsor") return flowSponsor();
     if(intent==="human") return flowLiveChat();
     /* people he knows — trained entries */
-    if(K.people){ var lowT=text.toLowerCase(); for(var pi=0; pi<K.people.length; pi++){ var P=K.people[pi]; for(var pj=0; pj<P.keywords.length; pj++){ if(lowT.indexOf(P.keywords[pj])>-1){ state.misses=0; bot(t(P.answer_en, P.answer_es)); mainMenuSoon(); return; } } } }
+    if(K.people){ try{ var lowT=text.toLowerCase(); for(var pi=0; pi<K.people.length; pi++){ var P=K.people[pi]; var pkeys=(P.keywords||P.aliases||[]); for(var pj=0; pj<pkeys.length; pj++){ if(lowT.indexOf(pkeys[pj])>-1){ state.misses=0; bot(t(P.answer_en, P.answer_es)); mainMenuSoon(); return; } } } }catch(e){} }
     /* fallback — never stonewall, never loop (the anti-Meta rule) */
     state.misses++;
     if(state.misses>=2){ flowFallback(); }
