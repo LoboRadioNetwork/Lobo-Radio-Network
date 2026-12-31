@@ -121,8 +121,13 @@ atOptions = {'key' : '60965a643bd61658c93f894e445196d7','format' : 'iframe','hei
      the flag list marks the email subject with a warning so flagged
      conversations can be spotted at a glance. */
   var FLAG_WORDS=["fuck","fucking","shit","bitch","asshole","bastard","motherfucker","bullshit","dickhead","whore","slut","faggot","nigger","nigga","retard","kill you","kill yourself","i'll kill","i will kill","burn your","shut the fuck up","suck my","go to hell","damn you"];
+  /* Names that contain a flag word but are NOT cussing (Perry, Dec 31):
+     "Thunderfuck" is Alaska Thunderfuck's name — one word, not flaggable.
+     Safe words are stripped before the scan so they never trip the flag. */
+  var SAFE_WORDS=["thunderfuck"];
   function scanFlags(txt){
     var low=" "+txt.toLowerCase()+" ";
+    SAFE_WORDS.forEach(function(s){ low=low.split(s).join(" "); });
     FLAG_WORDS.forEach(function(w){ if(low.indexOf(w)>-1 && state.flags.indexOf(w)===-1) state.flags.push(w); });
     var letters=txt.replace(/[^A-Za-z]/g,"");
     if(letters.length>=12){ var up=txt.replace(/[^A-Z]/g,"").length; if(up/letters.length>0.8 && state.flags.indexOf("ALL-CAPS shouting")===-1) state.flags.push("ALL-CAPS shouting"); }
