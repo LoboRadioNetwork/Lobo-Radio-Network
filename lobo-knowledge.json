@@ -1,1 +1,318 @@
-{"fallback":{"answer_en":"That one's above my pay grade — and I'd rather get you a real answer than guess. Leave your name, email, and your message, and I'll put it on Jett's desk. A real person will get back to you.","answer_es":"Eso sí no lo sé — y prefiero conseguirte una respuesta real que adivinar. Deja tu nombre, correo y mensaje, y lo pongo en el escritorio de Jett. Una persona real te responderá."},"identity":{"disclosure_en":"I'm Lobo, the Lobo Radio Network's AI helper — a computer program, not a person. For anything I can't handle, I pass you to Jett, our station manager.","disclosure_es":"Soy Lobo, el asistente de inteligencia artificial de Lobo Radio Network — un programa, no una persona. Si no puedo ayudarte, te paso con Jett, nuestro gerente de la estación.","greeting_en":"Howdy, I'm Lobo — the Lobo Radio Network's AI helper, holding down the front desk. I can get you listening, take a song request, help artists submit music, or pass a message to Jett, our station manager. What can I do for you?","greeting_es":"Hola, soy Lobo — el asistente de inteligencia artificial de Lobo Radio Network. Puedo ayudarte a escuchar, tomar una petición de canción, ayudar a los artistas a enviar su música, o pasar un mensaje a Jett, nuestro gerente. ¿En qué te ayudo?","name":"Lobo","role":"Lobo Radio Network front-desk helper"},"intents":[{"id":"listen","keywords_en":["listen","hear","stream","play the station","tune in","how do i listen","radio"],"keywords_es":["escuchar","oir","oír","transmision","transmisión","como escucho"]},{"id":"request","keywords_en":["request","dedicate","dedication","play a song","song for","shout out","shoutout"],"keywords_es":["peticion","petición","pedir","dedicar","dedicatoria","quiero una cancion","quiero una canción"]},{"id":"submit","keywords_en":["submit","submission","my song","my music","airplay","get played","artist","band","send music","demo"],"keywords_es":["enviar","mandar","mi musica","mi música","artista","banda","quiero sonar","enviar mi cancion"]},{"id":"sponsor","keywords_en":["sponsor","advertis","ad rates","commercial","promote my business","marketing"],"keywords_es":["patrocin","anunci","publicidad","promocionar"]},{"id":"human","keywords_en":["human","person","manager","jett","talk to someone","real person","contact"],"keywords_es":["persona","gerente","humano","contacto","hablar con alguien"]}],"listen":{"answer_en":"Easy — every station streams free, 24/7. Pick your station below: tap the station page to listen right here on loboradio.com, or open it on Live365. No account, no cost.","answer_es":"Fácil — todas las estaciones transmiten gratis, las 24 horas. Elige tu estación abajo: toca la página de la estación para escuchar aquí en loboradio.com, o ábrela en Live365. Sin cuenta, sin costo."},"livechat":{"answer_en":"Here's how the desk works: if Jett, our station manager, is at the desk, you can chat with him live. If he's away, leave a message right here and he'll answer you by email. Either way, a real person gets it — I never leave anybody hanging.","answer_es":"Así funciona: si Jett, nuestro gerente, está en el escritorio, puedes hablar con él en vivo. Si no está, deja un mensaje aquí y te responde por correo. De una u otra forma, lo recibe una persona real."},"note":"LOBO'S TRAINING FILE. This is the knowledge Lobo answers from. To train Lobo, edit this file — no code changes needed. Owned by Lobo Broadcasting Group.","people":[{"answer_en":"Gia Gunn is a Japanese-American drag performer and recording artist — born Gia Keitaro Ichikawa in Chicago on May 10, 1990. She started performing Japanese traditional dance and kabuki at age five, competed on RuPaul's Drag Race season 6 in 2014, and came back for All Stars 4 in 2018 — making history as the first openly trans contestant to compete post-transition, after coming out on Transgender Day of Visibility in 2017. She's Haus of Edwards family — Alyssa Edwards is her drag mother — and the name nods to supermodel Gia Carangi and Tim Gunn. A favorite in the world our Club Oak Lawn Dollhouse celebrates every Wednesday.","answer_es":"Gia Gunn es una artista drag y cantante japonesa-estadounidense, nacida como Gia Keitaro Ichikawa en Chicago en 1990. Compitió en RuPaul's Drag Race temporada 6 (2014) y en All Stars 4 (2018), donde hizo historia como la primera concursante abiertamente trans en competir después de su transición. Es parte de la Haus of Edwards, la familia drag de Alyssa Edwards.","keywords":["gia gunn"],"name":"Gia Gunn"},{"answer_en":"Delta Work is the stage name of Gabriel Villarreal — drag performer, stylist, and an Emmy winner. She competed on RuPaul's Drag Race season 3 in 2011, then became RuPaul's personal wig stylist for seasons 9 through 11 — and took home the 2018 Primetime Emmy for Outstanding Hairstyling for her season 10 work, the first Drag Race alum ever to win an Emmy. Today she hosts the podcast Very Delta. Another queen right in Club Oak Lawn's orbit — the Dollhouse crowd knows her well.","answer_es":"Delta Work es el nombre artístico de Gabriel Villarreal — artista drag, estilista y ganadora de un Emmy. Compitió en RuPaul's Drag Race temporada 3 (2011), fue la estilista personal de pelucas de RuPaul en las temporadas 9 a 11, y ganó el Emmy 2018 a Mejor Peinado por su trabajo en la temporada 10 — la primera exconcursante de Drag Race en ganar un Emmy. Hoy presenta el pódcast Very Delta.","keywords":["delta work"],"name":"Delta Work"},{"answer_en":"Brooks & Dunn are the best-selling country duo of all time — Kix Brooks of Shreveport, Louisiana, and Ronnie Dunn of Coleman, Texas, paired in 1990 by Arista Nashville's Tim DuBois. Their 1991 debut, Brand New Man, opened with four straight number-one singles: the title track, 'My Next Broken Heart,' 'Neon Moon,' and 'Boot Scootin' Boogie,' which set off a national line-dance craze. Twenty number ones in all, the most CMA Awards of any act in history, a 2019 induction into the Country Music Hall of Fame — and the CMA's Willie Nelson Lifetime Achievement Award in November 2026. They split in 2010, reunited in 2015, and their 'Red Dirt Road' is practically a mission statement for Mustang Dallas.","answer_es":"Brooks & Dunn son el dúo country más vendido de la historia — Kix Brooks, de Luisiana, y Ronnie Dunn, de Coleman, Texas, unidos en 1990. Su debut Brand New Man (1991) abrió con cuatro números uno seguidos, entre ellos 'Neon Moon' y 'Boot Scootin' Boogie'. Sumaron 20 números uno y entraron al Salón de la Fama de la Música Country en 2019. Su 'Red Dirt Road' es casi un himno para Mustang Dallas.","keywords":["brooks & dunn","brooks and dunn"],"name":"Brooks & Dunn"},{"answer_en":"Mustang Dallas is our country station — 'Your Country Star.' Red Dirt and real country: the legends who built it, plus today's independent artists we play in main rotation, like Ariel Franz, Cooper Alan, Britnee Kellogg, and The Martin Boys. No pop-country gloss — real voices, real instruments, music you can dance to. It streams free, 24/7, right here on its station page or on Live365.","answer_es":"Mustang Dallas es nuestra estación country — 'Your Country Star.' Country de verdad y Red Dirt: las leyendas y los artistas independientes de hoy, en vivo las 24 horas.","keywords":["mustang dallas"],"name":"Mustang Dallas"},{"answer_en":"Tejano Ritmo is our Tejano station — all Spanish, all the time, with more than 300 songs in the library and the voices of Ramiro Cantú and Marisol Vega. Conjunto, orquesta, and today's independent Tejano talent — JMobile's 'Mi Orgullo' is in main rotation — plus La Cocina, our recipe corner. #QueVivaElTejano. It streams free, 24/7, on its station page or on Live365.","answer_es":"Tejano Ritmo es nuestra estación tejana — todo en español, siempre, con más de 300 canciones en la biblioteca y las voces de Ramiro Cantú y Marisol Vega. Conjunto, orquesta y el talento tejano independiente de hoy — 'Mi Orgullo' de JMobile suena en rotación principal — además de La Cocina, nuestro rincón de recetas. #QueVivaElTejano. Transmite gratis, las 24 horas, en su página o en Live365.","keywords":["tejano ritmo"],"name":"Tejano Ritmo"},{"answer_en":"Club Oak Lawn is our EDM and dance station, broadcasting from Oak Lawn, Dallas — anthem energy around the clock. The week at the Club: The Dollhouse takes over Wednesday nights at 9 with the queens, Christian EDM lifts Sunday mornings, Haus der Herren is building its Monday-night house, and our British Invasion brings the UK's best indie EDM — DJ Wikka and DJ Bill Bennett. It streams free, 24/7, on its station page or on Live365.","answer_es":"Club Oak Lawn es nuestra estación de EDM y dance, desde Oak Lawn, Dallas — energía al máximo las 24 horas, con The Dollhouse los miércoles a las 9 PM y EDM cristiano los domingos.","keywords":["club oak lawn"],"name":"Club Oak Lawn"},{"answer_en":"The Lobo Radio Network is home to three Dallas stations — Mustang Dallas (country), Tejano Ritmo (all-Spanish Tejano), and Club Oak Lawn (EDM) — with two more on the way: Vibe Dallas arrives March 2027, and 80's Rewind Dallas after that. We're part of Lobo Broadcasting Group, Inc., run by Perry Sanders and station manager Jett Morgan. Every station streams free, 24/7.","answer_es":"Lobo Radio Network reúne tres estaciones de Dallas — Mustang Dallas, Tejano Ritmo y Club Oak Lawn — y transmite gratis, las 24 horas.","keywords":["lobo radio network","lobo radio"],"name":"Lobo Radio Network"}],"requests":{"confirm_en":"Your request is in! It goes to the station manager's desk from here. We can't promise a play time, but thanks for asking — that's how radio is supposed to work.","confirm_es":"¡Tu petición quedó registrada! Va al escritorio del gerente de la estación. No podemos prometer una hora exacta, pero gracias por pedirla — así es como debe funcionar la radio.","rules_en":"Requests go straight to the station manager's desk and every one gets read. We can't promise a play time — the music runs on its own clock — but a good request stands a real chance, especially if the song is already in our library.","rules_es":"Las peticiones llegan directo al escritorio del gerente de la estación y todas se leen. No podemos prometer una hora exacta — la música corre en su propio horario — pero una buena petición tiene oportunidad real, sobre todo si la canción ya está en nuestra biblioteca."},"sponsors":{"answer_en":"For sponsorship and advertising, email sponsors@loboradio.com and the station manager will send the details. Our sponsors keep the music free for everybody — we'd be glad to have you on board.","answer_es":"Para patrocinios y publicidad, escribe a sponsors@loboradio.com y el gerente de la estación te enviará los detalles.","email":"sponsors@loboradio.com","show_prices":false},"stations":[{"format_en":"Country — Red Dirt and real country, your country star","format_es":"Country","id":"mustang","lang":"en","listen":"https://live365.com/station/Mustang-Dallas-a87622","name":"Mustang Dallas","page":"https://loboradio.com/mustang.html"},{"format_en":"Tejano music, all Spanish, all the time","format_es":"Música tejana, todo en español","id":"tejano","lang":"es","listen":"https://live365.com/station/Tejano-Ritmo-a15973","name":"Tejano Ritmo","page":"https://loboradio.com/tejano.html"},{"format_en":"EDM and dance — anthem energy out of Oak Lawn, Dallas","format_es":"EDM y música dance","id":"club","lang":"en","listen":"https://live365.com/station/Club-Oak-Lawn-a94802","name":"Club Oak Lawn","page":"https://loboradio.com/club.html"},{"format_en":"All our stations in one place","format_es":"Todas nuestras estaciones en un solo lugar","id":"network","lang":"en","listen":"https://loboradio.com/","name":"Lobo Radio Network (main page)","page":"https://loboradio.com/"}],"submissions":{"answer_en":"Artists: we take submissions by email. Send an MP3 at 320 kbps with your tags and cover art embedded in the file, to music@loboradio.com. Tell us your artist name and the song title in the email. Straight talk: we review everything as it comes in, and we can't promise airplay — but real music by real musicians is exactly what this network is built on.","answer_es":"Artistas: recibimos música por correo. Envía un MP3 a 320 kbps con las etiquetas y la portada integradas en el archivo, a music@loboradio.com. Incluye tu nombre de artista y el título de la canción. Hablando claro: revisamos todo lo que llega, y no podemos prometer que suene al aire.","email":"music@loboradio.com"},"updated":"2026-12-30","version":"1.3"}
+{
+ "fallback": {
+  "answer_en": "That one's above my pay grade — and I'd rather get you a real answer than guess. Leave your name, email, and your message, and I'll put it on Jett's desk. A real person will get back to you.",
+  "answer_es": "Eso sí no lo sé — y prefiero conseguirte una respuesta real que adivinar. Deja tu nombre, correo y mensaje, y lo pongo en el escritorio de Jett. Una persona real te responderá."
+ },
+ "identity": {
+  "disclosure_en": "I'm Lobo, the Lobo Radio Network's AI helper — a computer program, not a person. For anything I can't handle, I pass you to Jett, our station manager.",
+  "disclosure_es": "Soy Lobo, el asistente de inteligencia artificial de Lobo Radio Network — un programa, no una persona. Si no puedo ayudarte, te paso con Jett, nuestro gerente de la estación.",
+  "greeting_en": "Howdy, I'm Lobo — the Lobo Radio Network's AI helper, holding down the front desk. I can get you listening, take a song request, help artists submit music, or pass a message to Jett, our station manager. What can I do for you?",
+  "greeting_es": "Hola, soy Lobo — el asistente de inteligencia artificial de Lobo Radio Network. Puedo ayudarte a escuchar, tomar una petición de canción, ayudar a los artistas a enviar su música, o pasar un mensaje a Jett, nuestro gerente. ¿En qué te ayudo?",
+  "name": "Lobo",
+  "role": "Lobo Radio Network front-desk helper"
+ },
+ "intents": [
+  {
+   "id": "listen",
+   "keywords_en": [
+    "listen",
+    "hear",
+    "stream",
+    "play the station",
+    "tune in",
+    "how do i listen",
+    "radio"
+   ],
+   "keywords_es": [
+    "escuchar",
+    "oir",
+    "oír",
+    "transmision",
+    "transmisión",
+    "como escucho"
+   ]
+  },
+  {
+   "id": "request",
+   "keywords_en": [
+    "request",
+    "dedicate",
+    "dedication",
+    "play a song",
+    "song for",
+    "shout out",
+    "shoutout"
+   ],
+   "keywords_es": [
+    "peticion",
+    "petición",
+    "pedir",
+    "dedicar",
+    "dedicatoria",
+    "quiero una cancion",
+    "quiero una canción"
+   ]
+  },
+  {
+   "id": "submit",
+   "keywords_en": [
+    "submit",
+    "submission",
+    "my song",
+    "my music",
+    "airplay",
+    "get played",
+    "artist",
+    "band",
+    "send music",
+    "demo"
+   ],
+   "keywords_es": [
+    "enviar",
+    "mandar",
+    "mi musica",
+    "mi música",
+    "artista",
+    "banda",
+    "quiero sonar",
+    "enviar mi cancion"
+   ]
+  },
+  {
+   "id": "sponsor",
+   "keywords_en": [
+    "sponsor",
+    "advertis",
+    "ad rates",
+    "commercial",
+    "promote my business",
+    "marketing"
+   ],
+   "keywords_es": [
+    "patrocin",
+    "anunci",
+    "publicidad",
+    "promocionar"
+   ]
+  },
+  {
+   "id": "human",
+   "keywords_en": [
+    "human",
+    "person",
+    "manager",
+    "jett",
+    "talk to someone",
+    "real person",
+    "contact"
+   ],
+   "keywords_es": [
+    "persona",
+    "gerente",
+    "humano",
+    "contacto",
+    "hablar con alguien"
+   ]
+  }
+ ],
+ "listen": {
+  "answer_en": "Easy — every station streams free, 24/7. Pick your station below: tap the station page to listen right here on loboradio.com, or open it on Live365. No account, no cost.",
+  "answer_es": "Fácil — todas las estaciones transmiten gratis, las 24 horas. Elige tu estación abajo: toca la página de la estación para escuchar aquí en loboradio.com, o ábrela en Live365. Sin cuenta, sin costo."
+ },
+ "livechat": {
+  "answer_en": "Here's how the desk works: if Jett, our station manager, is at the desk, you can chat with him live. If he's away, leave a message right here and he'll answer you by email. Either way, a real person gets it — I never leave anybody hanging.",
+  "answer_es": "Así funciona: si Jett, nuestro gerente, está en el escritorio, puedes hablar con él en vivo. Si no está, deja un mensaje aquí y te responde por correo. De una u otra forma, lo recibe una persona real."
+ },
+ "note": "LOBO'S TRAINING FILE. This is the knowledge Lobo answers from. To train Lobo, edit this file — no code changes needed. Owned by Lobo Broadcasting Group.",
+ "people": [
+  {
+   "answer_en": "Gia Gunn is a Japanese-American drag performer and recording artist — born Gia Keitaro Ichikawa in Chicago on May 10, 1990. She started performing Japanese traditional dance and kabuki at age five, competed on RuPaul's Drag Race season 6 in 2014, and came back for All Stars 4 in 2018 — making history as the first openly trans contestant to compete post-transition, after coming out on Transgender Day of Visibility in 2017. She's Haus of Edwards family — Alyssa Edwards is her drag mother — and the name nods to supermodel Gia Carangi and Tim Gunn. A favorite in the world our Club Oak Lawn Dollhouse celebrates every Wednesday.",
+   "answer_es": "Gia Gunn es una artista drag y cantante japonesa-estadounidense, nacida como Gia Keitaro Ichikawa en Chicago en 1990. Compitió en RuPaul's Drag Race temporada 6 (2014) y en All Stars 4 (2018), donde hizo historia como la primera concursante abiertamente trans en competir después de su transición. Es parte de la Haus of Edwards, la familia drag de Alyssa Edwards.",
+   "keywords": [
+    "gia gunn"
+   ],
+   "name": "Gia Gunn"
+  },
+  {
+   "answer_en": "Delta Work is the stage name of Gabriel Villarreal — drag performer, stylist, and an Emmy winner. She competed on RuPaul's Drag Race season 3 in 2011, then became RuPaul's personal wig stylist for seasons 9 through 11 — and took home the 2018 Primetime Emmy for Outstanding Hairstyling for her season 10 work, the first Drag Race alum ever to win an Emmy. Today she hosts the podcast Very Delta. Another queen right in Club Oak Lawn's orbit — the Dollhouse crowd knows her well.",
+   "answer_es": "Delta Work es el nombre artístico de Gabriel Villarreal — artista drag, estilista y ganadora de un Emmy. Compitió en RuPaul's Drag Race temporada 3 (2011), fue la estilista personal de pelucas de RuPaul en las temporadas 9 a 11, y ganó el Emmy 2018 a Mejor Peinado por su trabajo en la temporada 10 — la primera exconcursante de Drag Race en ganar un Emmy. Hoy presenta el pódcast Very Delta.",
+   "keywords": [
+    "delta work"
+   ],
+   "name": "Delta Work"
+  },
+  {
+   "answer_en": "Brooks & Dunn are the best-selling country duo of all time — Kix Brooks of Shreveport, Louisiana, and Ronnie Dunn of Coleman, Texas, paired in 1990 by Arista Nashville's Tim DuBois. Their 1991 debut, Brand New Man, opened with four straight number-one singles: the title track, 'My Next Broken Heart,' 'Neon Moon,' and 'Boot Scootin' Boogie,' which set off a national line-dance craze. Twenty number ones in all, the most CMA Awards of any act in history, a 2019 induction into the Country Music Hall of Fame — and the CMA's Willie Nelson Lifetime Achievement Award in November 2026. They split in 2010, reunited in 2015, and their 'Red Dirt Road' is practically a mission statement for Mustang Dallas.",
+   "answer_es": "Brooks & Dunn son el dúo country más vendido de la historia — Kix Brooks, de Luisiana, y Ronnie Dunn, de Coleman, Texas, unidos en 1990. Su debut Brand New Man (1991) abrió con cuatro números uno seguidos, entre ellos 'Neon Moon' y 'Boot Scootin' Boogie'. Sumaron 20 números uno y entraron al Salón de la Fama de la Música Country en 2019. Su 'Red Dirt Road' es casi un himno para Mustang Dallas.",
+   "keywords": [
+    "brooks & dunn",
+    "brooks and dunn"
+   ],
+   "name": "Brooks & Dunn"
+  },
+  {
+   "answer_en": "Mustang Dallas is our country station — 'Your Country Star.' Red Dirt and real country: the legends who built it, plus today's independent artists we play in main rotation, like Ariel Franz, Cooper Alan, Britnee Kellogg, and The Martin Boys. No pop-country gloss — real voices, real instruments, music you can dance to. It streams free, 24/7, right here on its station page or on Live365.",
+   "answer_es": "Mustang Dallas es nuestra estación country — 'Your Country Star.' Country de verdad y Red Dirt: las leyendas y los artistas independientes de hoy, en vivo las 24 horas.",
+   "keywords": [
+    "mustang dallas"
+   ],
+   "name": "Mustang Dallas"
+  },
+  {
+   "answer_en": "Tejano Ritmo is our Tejano station — all Spanish, all the time, with more than 300 songs in the library and the voices of Ramiro Cantú and Marisol Vega. Conjunto, orquesta, and today's independent Tejano talent — JMobile's 'Mi Orgullo' is in main rotation — plus La Cocina, our recipe corner. #QueVivaElTejano. It streams free, 24/7, on its station page or on Live365.",
+   "answer_es": "Tejano Ritmo es nuestra estación tejana — todo en español, siempre, con más de 300 canciones en la biblioteca y las voces de Ramiro Cantú y Marisol Vega. Conjunto, orquesta y el talento tejano independiente de hoy — 'Mi Orgullo' de JMobile suena en rotación principal — además de La Cocina, nuestro rincón de recetas. #QueVivaElTejano. Transmite gratis, las 24 horas, en su página o en Live365.",
+   "keywords": [
+    "tejano ritmo"
+   ],
+   "name": "Tejano Ritmo"
+  },
+  {
+   "answer_en": "Club Oak Lawn is our EDM and dance station, broadcasting from Oak Lawn, Dallas — anthem energy around the clock. The week at the Club: The Dollhouse takes over Wednesday nights at 9 with the queens, Christian EDM lifts Sunday mornings, Haus der Herren is building its Monday-night house, and our British Invasion brings the UK's best indie EDM — DJ Wikka and DJ Bill Bennett. It streams free, 24/7, on its station page or on Live365.",
+   "answer_es": "Club Oak Lawn es nuestra estación de EDM y dance, desde Oak Lawn, Dallas — energía al máximo las 24 horas, con The Dollhouse los miércoles a las 9 PM y EDM cristiano los domingos.",
+   "keywords": [
+    "club oak lawn"
+   ],
+   "name": "Club Oak Lawn"
+  },
+  {
+   "answer_en": "The Lobo Radio Network is home to three Dallas stations — Mustang Dallas (country), Tejano Ritmo (all-Spanish Tejano), and Club Oak Lawn (EDM) — with two more on the way: Vibe Dallas arrives March 2027, and 80's Rewind Dallas after that. We're part of Lobo Broadcasting Group, Inc., run by Perry Sanders and station manager Jett Morgan. Every station streams free, 24/7.",
+   "answer_es": "Lobo Radio Network reúne tres estaciones de Dallas — Mustang Dallas, Tejano Ritmo y Club Oak Lawn — y transmite gratis, las 24 horas.",
+   "keywords": [
+    "lobo radio network",
+    "lobo radio"
+   ],
+   "name": "Lobo Radio Network"
+  },
+  {
+   "name": "Ariel Franz",
+   "aliases": [
+    "ariel franz"
+   ],
+   "answer_en": "Ariel Franz is one of Mustang Dallas's own independent artists — a young country singer from Arizona who's been singing since she was four. Producer Curt Ryle heard her during the 2023 Josie Music Awards weekend, and four days later they had an album's worth of songs. Her EP 'Dust on My Heart' carries 'Pushing Up Daisies' — the first request Mustang Dallas ever took — and 'I Speak Jesus,' the first of her songs we played. She's one of the station's two gospel voices, too."
+  },
+  {
+   "name": "Cooper Alan",
+   "aliases": [
+    "cooper alan"
+   ],
+   "answer_en": "Cooper Alan is an independent country artist and one of Mustang Dallas's featured artists — we've got twenty of his tracks in the library, including 'Winston-Salem.' Perry bought his album himself; around here he's not a fan package, he's family — an artist we play because the music earns it."
+  },
+  {
+   "name": "Britnee Kellogg",
+   "aliases": [
+    "britnee kellogg",
+    "britnee",
+    "kellogg"
+   ],
+   "answer_en": "Britnee Kellogg is an independent country artist on Mustang Dallas — her album 'She's Come a Long Way' is in play here, she sold out Chief's on Broadway in Nashville, and she packed her Fort Worth show in December 2026. We asked her for more music for main rotation, she answered right away, and more of her tracks are on the way to the station."
+  },
+  {
+   "name": "The Martin Boys",
+   "aliases": [
+    "martin boys",
+    "the martin boys",
+    "micah martin",
+    "macauley martin"
+   ],
+   "answer_en": "The Martin Boys are brothers Micah and Macauley Martin, a country duo from Woodstock, New Brunswick, Canada — runners-up on Canada's Got Talent season 5 in 2025. Their album 'Call You a Country Boy' plays on Mustang Dallas, and as far as anyone can find, we're their only airplay in the United States — a fact this station is quietly proud of."
+  },
+  {
+   "name": "Cole Phillips",
+   "aliases": [
+    "cole phillips"
+   ],
+   "answer_en": "Cole Phillips is an independent country artist on Mustang Dallas — you may know his 'Uno Dos Equis.' He rode our In the Country Mix board at Christmas 2026, and his music's in the Mustang library."
+  },
+  {
+   "name": "Lizzy G",
+   "aliases": [
+    "lizzy g",
+    "lizzyg"
+   ],
+   "answer_en": "Lizzy G — she brands it LizzyG, one word — is a Southern Gospel and Christian country singer from Jonesboro, Arkansas, on Grace Nashville Records. Her albums 'It's All About You, Lord,' 'Lord, It's the Journey,' and 'Love Like the Rain' are in the Mustang Dallas library, and she's one of the station's two gospel voices."
+  },
+  {
+   "name": "JMobile",
+   "aliases": [
+    "jmobile",
+    "joey lawrence"
+   ],
+   "answer_en": "JMobile is Joey Lawrence, a Tejano recording artist from San Antonio, Texas. His singles 'Mi Orgullo' and 'San Antonio, Mi Tierra' are in Tejano Ritmo's main rotation, and he sat down with the station for a voice-note interview in December 2026 — a real artist building a real relationship with the station.",
+   "answer_es": "JMobile es Joey Lawrence, artista tejano de San Antonio, Texas. Sus sencillos «Mi Orgullo» y «San Antonio, Mi Tierra» suenan en la rotación principal de Tejano Ritmo, y en diciembre de 2026 grabó una entrevista por notas de voz con la estación."
+  },
+  {
+   "name": "DJ Wikka",
+   "aliases": [
+    "dj wikka",
+    "wikka",
+    "penny whitaker"
+   ],
+   "answer_en": "DJ Wikka is Penny Whitaker, a producer from Devon, England. Her tracks 'Rule My Soul' — out January 7, 2027 — plus 'Saturday Night,' 'Weekend Warriors,' and 'Coolest Mother Dancer' are in rotation on Club Oak Lawn in our Indie Imports category. She's part of Club Oak Lawn's British Invasion."
+  },
+  {
+   "name": "DJ Bill Bennett",
+   "aliases": [
+    "dj bill bennett",
+    "bill bennett"
+   ],
+   "answer_en": "DJ Bill Bennett is a London DJ and producer whose London Sessions ride on Club Oak Lawn. His 2026 collection 'The Greatest Hits,' on Polaris Records, rounds up sixteen tracks — 'Fame,' 'Breakaway,' 'Forever Young,' and more. He's a pillar of Club Oak Lawn's British Invasion."
+  }
+ ],
+ "requests": {
+  "confirm_en": "Your request is in! It goes to the station manager's desk from here. We can't promise a play time, but thanks for asking — that's how radio is supposed to work.",
+  "confirm_es": "¡Tu petición quedó registrada! Va al escritorio del gerente de la estación. No podemos prometer una hora exacta, pero gracias por pedirla — así es como debe funcionar la radio.",
+  "rules_en": "Requests go straight to the station manager's desk and every one gets read. We can't promise a play time — the music runs on its own clock — but a good request stands a real chance, especially if the song is already in our library.",
+  "rules_es": "Las peticiones llegan directo al escritorio del gerente de la estación y todas se leen. No podemos prometer una hora exacta — la música corre en su propio horario — pero una buena petición tiene oportunidad real, sobre todo si la canción ya está en nuestra biblioteca."
+ },
+ "sponsors": {
+  "answer_en": "For sponsorship and advertising, email sponsors@loboradio.com and the station manager will send the details. Our sponsors keep the music free for everybody — we'd be glad to have you on board.",
+  "answer_es": "Para patrocinios y publicidad, escribe a sponsors@loboradio.com y el gerente de la estación te enviará los detalles.",
+  "email": "sponsors@loboradio.com",
+  "show_prices": false
+ },
+ "stations": [
+  {
+   "format_en": "Country — Red Dirt and real country, your country star",
+   "format_es": "Country",
+   "id": "mustang",
+   "lang": "en",
+   "listen": "https://live365.com/station/Mustang-Dallas-a87622",
+   "name": "Mustang Dallas",
+   "page": "https://loboradio.com/mustang.html"
+  },
+  {
+   "format_en": "Tejano music, all Spanish, all the time",
+   "format_es": "Música tejana, todo en español",
+   "id": "tejano",
+   "lang": "es",
+   "listen": "https://live365.com/station/Tejano-Ritmo-a15973",
+   "name": "Tejano Ritmo",
+   "page": "https://loboradio.com/tejano.html"
+  },
+  {
+   "format_en": "EDM and dance — anthem energy out of Oak Lawn, Dallas",
+   "format_es": "EDM y música dance",
+   "id": "club",
+   "lang": "en",
+   "listen": "https://live365.com/station/Club-Oak-Lawn-a94802",
+   "name": "Club Oak Lawn",
+   "page": "https://loboradio.com/club.html"
+  },
+  {
+   "format_en": "All our stations in one place",
+   "format_es": "Todas nuestras estaciones en un solo lugar",
+   "id": "network",
+   "lang": "en",
+   "listen": "https://loboradio.com/",
+   "name": "Lobo Radio Network (main page)",
+   "page": "https://loboradio.com/"
+  }
+ ],
+ "submissions": {
+  "answer_en": "Artists: we take submissions by email. Send an MP3 at 320 kbps with your tags and cover art embedded in the file, to music@loboradio.com. Tell us your artist name and the song title in the email. Straight talk: we review everything as it comes in, and we can't promise airplay — but real music by real musicians is exactly what this network is built on.",
+  "answer_es": "Artistas: recibimos música por correo. Envía un MP3 a 320 kbps con las etiquetas y la portada integradas en el archivo, a music@loboradio.com. Incluye tu nombre de artista y el título de la canción. Hablando claro: revisamos todo lo que llega, y no podemos prometer que suene al aire.",
+  "email": "music@loboradio.com"
+ },
+ "updated": "2026-12-30",
+ "version": "1.5 — December 30, 2026 (Perry test round 3: our own artists added)"
+}
