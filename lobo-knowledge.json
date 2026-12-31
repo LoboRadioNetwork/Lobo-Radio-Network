@@ -256,6 +256,25 @@
     "bill bennett"
    ],
    "answer_en": "DJ Bill Bennett is a London DJ and producer whose London Sessions ride on Club Oak Lawn. His 2026 collection 'The Greatest Hits,' on Polaris Records, rounds up sixteen tracks — 'Fame,' 'Breakaway,' 'Forever Young,' and more. He's a pillar of Club Oak Lawn's British Invasion."
+  },
+  {
+   "name": "Ramiro Cantú",
+   "aliases": [
+    "ramiro cantú",
+    "ramiro cantu",
+    "ramiro"
+   ],
+   "answer_en": "Ramiro Cantú is one of the two voices of Tejano Ritmo — an on-air host of the station, all in Spanish, signing off with #QueVivaElTejano. If you're listening to Tejano Ritmo, Ramiro is one of the voices guiding you through the conjunto, the orquestas, and today's independent Tejano talent.",
+   "answer_es": "Ramiro Cantú es una de las dos voces de Tejano Ritmo — locutor de la estación, todo en español, con la despedida #QueVivaElTejano. Si estás escuchando Tejano Ritmo, Ramiro es una de las voces que te acompañan entre el conjunto, las orquestas y el talento tejano independiente de hoy."
+  },
+  {
+   "name": "Marisol Vega",
+   "aliases": [
+    "marisol vega",
+    "marisol"
+   ],
+   "answer_en": "Marisol Vega is one of the two voices of Tejano Ritmo — an on-air host of the station alongside Ramiro Cantú. Her family's recipes are the heart of La Cocina, the station's recipe corner — her mother's Latin sauces are station legend.",
+   "answer_es": "Marisol Vega es una de las dos voces de Tejano Ritmo — locutora de la estación junto a Ramiro Cantú. Las recetas de su familia son el corazón de La Cocina, el rincón de recetas de la estación — las salsas latinas de su madre son leyenda en la casa."
   }
  ],
  "requests": {
@@ -314,5 +333,5 @@
   "email": "music@loboradio.com"
  },
  "updated": "2026-12-30",
- "version": "1.5 — December 30, 2026 (Perry test round 3: our own artists added)"
+ "version": "1.6 — December 30, 2026 (Tejano voices added)"
 }
