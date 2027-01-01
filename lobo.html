@@ -46,7 +46,8 @@ atOptions = {'key' : '60965a643bd61658c93f894e445196d7','format' : 'iframe','hei
 <footer><p>© 2027 Lobo Radio Network · Lobo Broadcasting Group · Dallas, Texas</p><p id="contact">Questions &amp; requests: <a href="mailto:info@loboradio.com">info@loboradio.com</a> · Sponsors: <a href="mailto:sponsors@loboradio.com">sponsors@loboradio.com</a> · Affiliates: <a href="mailto:affiliates@loboradio.com">affiliates@loboradio.com</a></p><p><a href="guestbook.html">✍️ Sign the Guest Book</a> — join the Founding Herd, first to hear about giveaways and launches. · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · <a href="contact.html">Contact</a> · <a href="artists.html">Our Artists</a> · <a href="programs.html">Station Programs</a> · <a href="tributes.html">Legends &amp; Recipes</a> · <a href="week.html">This Week at Lobo</a></p></footer><!-- ============================================================
   LOBO — Lobo Radio Network front-desk chat widget (PROTOTYPE)
   Paste this whole block just before </body> on any page.
-  Lobo answers from lobo-knowledge.json (his training file).
+  Lobo answers from lobo-knowledge.json (his training file) and
+  lobo-catalog.json (Stage 2: the station libraries, for song/artist lookup).
   To "train" Lobo: edit lobo-knowledge.json. No code changes.
 
   *** TO BE WIRED BEFORE LAUNCH ***
@@ -103,7 +104,7 @@ atOptions = {'key' : '60965a643bd61658c93f894e445196d7','format' : 'iframe','hei
 
   var K = window.LOBO_KNOWLEDGE || null;   /* demo.html injects it inline */
   var lang = "en";
-  var state = { mode:"idle", req:{}, fb:{}, misses:0, tx:[], flags:[], logSent:false, idleTimer:null };
+  var state = { mode:"idle", req:{}, fb:{}, misses:0, tx:[], flags:[], threats:[], logSent:false, idleTimer:null };
   var els = {};
   ["lobo-btn","lobo-panel","lobo-log","lobo-quick","lobo-form","lobo-input","lobo-disclosure"].forEach(function(id){ els[id]=document.getElementById(id); });
 
@@ -122,15 +123,51 @@ atOptions = {'key' : '60965a643bd61658c93f894e445196d7','format' : 'iframe','hei
      which emails it to the station mailbox. Visitor language matching
      the flag list marks the email subject with a warning so flagged
      conversations can be spotted at a glance. */
-  var FLAG_WORDS=["fuck","fucking","shit","bitch","asshole","bastard","motherfucker","bullshit","dickhead","whore","slut","faggot","nigger","nigga","retard","kill you","kill yourself","i'll kill","i will kill","burn your","shut the fuck up","suck my","go to hell","damn you"];
-  /* Names that contain a flag word but are NOT cussing (Perry, Dec 31):
-     "Thunderfuck" is Alaska Thunderfuck's name — one word, not flaggable.
-     Safe words are stripped before the scan so they never trip the flag. */
-  var SAFE_WORDS=["thunderfuck"];
+  /* Two classes (Stage 2 rework, Jan 1, 2027): THREATS are marked
+     distinctly in the log subject ("\u26A0 THREAT"); PROFANITY keeps the
+     plain "\u26A0 FLAGGED". Matching is word-boundary, not substring.
+     Known names and titles are stripped before the scan so they never
+     trip the flag — "Thunderfuck" is Alaska Thunderfuck's name, not
+     cussing (Perry, Dec 31), and a visitor asking about a song called
+     "Sexy Bitch" is asking about a song. The allowlist is built from
+     the catalog and the knowledge base when those files load. */
+  var THREAT_WORDS=["kill you","kill yourself","i'll kill","i will kill","burn your"];
+  var PROFANITY_WORDS=["fuck","fucking","shit","bitch","asshole","bastard","motherfucker","bullshit","dickhead","whore","slut","faggot","nigger","nigga","retard","shut the fuck up","suck my","go to hell","damn you"];
+  var SAFE_WORDS=["thunderfuck","alaska thunderfuck"];
+  var FLAG_ALLOW=[];
+  function flagEsc(s){ return s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"); }
+  function wordHit(low,w){
+    return new RegExp("(^|[^a-z0-9])"+flagEsc(w)+"([^a-z0-9]|$)").test(low);
+  }
+  function buildFlagAllow(){
+    var allow={};
+    function consider(s){
+      if(!s) return;
+      var ls=String(s).toLowerCase();
+      var words=THREAT_WORDS.concat(PROFANITY_WORDS);
+      if(!words.some(function(w){ return ls.indexOf(w)>-1; })) return;
+      allow[ls]=true;
+      var toks=ls.split(/[^a-z0-9']+/).filter(function(x){ return x.length>0; });
+      toks.forEach(function(tok, i){
+        words.forEach(function(w){
+          if(tok.indexOf(w)===-1) return;
+          if(tok!==w) allow[tok]=true;
+          [[i-1,i],[i,i+1],[i-1,i+1]].forEach(function(span){
+            if(span[0]<0 || span[1]>=toks.length) return;
+            allow[toks.slice(span[0], span[1]+1).join(" ")]=true;
+          });
+        });
+      });
+    }
+    if(typeof CAT!=="undefined" && CAT) CAT.forEach(function(r){ consider(r.artist); consider(r.title); });
+    if(K && K.people) K.people.forEach(function(p){ consider(p.name||""); (p.keywords||[]).forEach(consider); });
+    FLAG_ALLOW=Object.keys(allow).sort(function(a,b){ return b.length-a.length; });
+  }
   function scanFlags(txt){
     var low=" "+txt.toLowerCase()+" ";
-    SAFE_WORDS.forEach(function(s){ low=low.split(s).join(" "); });
-    FLAG_WORDS.forEach(function(w){ if(low.indexOf(w)>-1 && state.flags.indexOf(w)===-1) state.flags.push(w); });
+    SAFE_WORDS.concat(FLAG_ALLOW).forEach(function(s){ low=low.split(s).join(" "); });
+    THREAT_WORDS.forEach(function(w){ if(wordHit(low,w) && state.threats.indexOf(w)===-1) state.threats.push(w); });
+    PROFANITY_WORDS.forEach(function(w){ if(wordHit(low,w) && state.flags.indexOf(w)===-1) state.flags.push(w); });
     var letters=txt.replace(/[^A-Za-z]/g,"");
     if(letters.length>=12){ var up=txt.replace(/[^A-Z]/g,"").length; if(up/letters.length>0.8 && state.flags.indexOf("ALL-CAPS shouting")===-1) state.flags.push("ALL-CAPS shouting"); }
   }
@@ -138,11 +175,154 @@ atOptions = {'key' : '60965a643bd61658c93f894e445196d7','format' : 'iframe','hei
   function flushLog(){
     if(!state.tx.length || state.logSent) return;
     state.logSent=true;
-    var flagged=state.flags.length>0;
-    var payload={ _subject:(flagged?"\u26A0 FLAGGED Lobo chat log":"Lobo chat log")+" \u2014 "+location.pathname,
-      page:location.href, flagged: flagged? state.flags.join(", ") : "none",
+    var threat=state.threats.length>0;
+    var flagged=threat || state.flags.length>0;
+    var flagDetail= threat? ("THREAT: "+state.threats.join(", ")+(state.flags.length? " | also flagged: "+state.flags.join(", ") : "")) : (flagged? state.flags.join(", ") : "none");
+    var payload={ _subject:(threat?"\u26A0 THREAT Lobo chat log": flagged?"\u26A0 FLAGGED Lobo chat log":"Lobo chat log")+" \u2014 "+location.pathname,
+      page:location.href, flagged: flagDetail,
       transcript: state.tx.join("\n") };
     try{ fetch(LOBO_LOG_ENDPOINT,{method:"POST",headers:{"Accept":"application/json","Content-Type":"application/json"},body:JSON.stringify(payload),keepalive:true}).catch(function(){}); }catch(e){}
+  }
+
+  /* ===== Stage 2: the catalog (lobo-catalog.json) =====
+     Built from our own Live365 library pulls. Lobo answers song and
+     artist questions ONLY from these shelves, and says so when a song
+     or artist is not there. He never improvises. */
+  var CAT=null, CAT_PROMISE=null;
+  function normTxt(s){
+    return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g," ").replace(/\s+/g," ").trim();
+  }
+  function loadCatalog(){
+    if(CAT) return Promise.resolve(CAT);
+    if(CAT_PROMISE) return CAT_PROMISE;
+    CAT_PROMISE=fetch("lobo-catalog.json").then(function(r){return r.json();}).then(function(j){
+      CAT=j.map(function(row){ row._na=normTxt(row.artist); row._nt=normTxt(row.title); return row; });
+      buildFlagAllow();
+      return CAT;
+    }).catch(function(){ CAT_PROMISE=null; return null; });
+    return CAT_PROMISE;
+  }
+  loadCatalog();
+  function catLine(r){
+    return r.artist+" \u2014 "+r.title+" ("+r.station+", "+(r.status==="ready"? t("in rotation","en rotaci\u00F3n") : t("parked right now","guardada por ahora"))+")";
+  }
+  function answerRows(rows, intro){
+    state.misses=0;
+    var msg=intro+"\n"+rows.slice(0,5).map(catLine).join("\n");
+    if(rows.length>5) msg+="\n"+t("\u2026and "+(rows.length-5)+" more on the shelf.","\u2026y "+(rows.length-5)+" m\u00E1s en el estante.");
+    bot(msg); mainMenuSoon();
+  }
+  function catalogMiss(){
+    state.misses=0;
+    bot(t("I don't see that on our shelves \u2014 I only answer from our own library, and I won't guess. Want me to take a request for it anyway?","No veo eso en nuestros estantes \u2014 solo respondo desde nuestra propia biblioteca, y no voy a adivinar. \u00BFQuieres que tome una petici\u00F3n de todos modos?"));
+    quick([
+      {label:t("\uD83C\uDFB5 Request a song","\uD83C\uDFB5 Pedir una canci\u00F3n"), fn: flowRequestStart},
+      {label:t("\u2B05 Main menu","\u2B05 Men\u00FA principal"), fn:function(){ mainMenu(); }}
+    ]);
+  }
+  function searchCatalog(q, kind){
+    var titleHits=[], artistHits=[];
+    CAT.forEach(function(r){
+      if(q.length>=3 && (r._nt.indexOf(q)>-1 || (r._nt.length>=4 && q.indexOf(r._nt)>-1))) titleHits.push(r);
+      if(r._na.indexOf(q)>-1 || (r._na.length>=4 && q.indexOf(r._na)>-1)) artistHits.push(r);
+    });
+    if(kind==="title") return {rows:titleHits, byArtist:false};
+    if(kind==="artist") return {rows:artistHits, byArtist:true};
+    if(titleHits.length) return {rows:titleHits, byArtist:false};
+    return {rows:artistHits, byArtist:artistHits.length>0};
+  }
+  function catalogQuery(text){
+    var nq=normTxt(text), m=null, kind="both";
+    if(/mustang|tejano|club oak|the station|la estacion/.test(nq)) return null;
+    if(m=nq.match(/^do you (?:play|have|carry|got) (.+)$/)) nq=m[1];
+    else if(m=nq.match(/^who (?:sings|sang|does|performs) (.+)$/)){ nq=m[1]; kind="title"; }
+    else if(m=nq.match(/^what (?:songs|music|tracks) do you have (?:by|from) (.+)$/)){ nq=m[1]; kind="artist"; }
+    else if(m=nq.match(/^what do you have (?:by|from) (.+)$/)){ nq=m[1]; kind="artist"; }
+    else if(m=nq.match(/^anything (?:by|from) (.+)$/)){ nq=m[1]; kind="artist"; }
+    else if(m=nq.match(/^play (.+)$/)) nq=m[1];
+    else if(m=nq.match(/^tocan (.+)$/)) nq=m[1];
+    else if(m=nq.match(/^ponen (.+)$/)) nq=m[1];
+    else if(m=nq.match(/^tienen (.+)$/)) nq=m[1];
+    else if(m=nq.match(/^quien canta (.+)$/)){ nq=m[1]; kind="title"; }
+    else if(m=nq.match(/^que (?:canciones|musica) tienen de (.+)$/)){ nq=m[1]; kind="artist"; }
+    else if(m=nq.match(/^que tienen de (.+)$/)){ nq=m[1]; kind="artist"; }
+    else return null;
+    nq=nq.replace(/^(the song|a song|la cancion|una cancion|song|cancion) /,"").replace(/^(algo de|un poco de) /,"").trim();
+    if(nq.length<2) return null;
+    return {q:nq, kind:kind};
+  }
+  function runCatalog(text){
+    var query=catalogQuery(text);
+    if(!query) return false;
+    if(!CAT){
+      bot(t("One moment \u2014 checking our shelves\u2026","Un momento \u2014 revisando nuestros estantes\u2026"));
+      loadCatalog().then(function(){ if(CAT){ runCatalogAnswer(query); } else { catalogMiss(); } });
+      return true;
+    }
+    runCatalogAnswer(query);
+    return true;
+  }
+  function runCatalogAnswer(query){
+    if(query.q.indexOf("rule my soul")>-1){
+      var wikka=CAT.filter(function(r){ return r._na.indexOf("dj wikka")>-1; });
+      answerRows(wikka, t("\u201CRule My Soul\u201D is DJ Wikka's album (2027) \u2014 it isn't a single track. Here are the tracks we carry from DJ Wikka:","\u00ABRule My Soul\u00BB es el \u00E1lbum de DJ Wikka (2027) \u2014 no es una canci\u00F3n suelta. Estas son las canciones que tenemos de DJ Wikka:"));
+      return;
+    }
+    var res=searchCatalog(query.q, query.kind);
+    if(!res.rows.length){ catalogMiss(); return; }
+    if(res.byArtist){
+      answerRows(res.rows, t("Here's what's on our shelves by "+res.rows[0].artist+":","Esto es lo que tenemos en nuestros estantes de "+res.rows[0].artist+":"));
+    } else if(res.rows.length===1){
+      var r=res.rows[0], inRot=(r.status==="ready");
+      bot(t("Yes \u2014 \u201C"+r.title+"\u201D by "+r.artist+" is on "+r.station+(inRot? ", and it's in rotation." : ", but it's parked right now \u2014 not in the current rotation."),
+            "S\u00ED \u2014 \u00AB"+r.title+"\u00BB de "+r.artist+" est\u00E1 en "+r.station+(inRot? " y est\u00E1 en rotaci\u00F3n." : " pero est\u00E1 guardada por ahora \u2014 no est\u00E1 en la rotaci\u00F3n actual.")));
+      state.misses=0; mainMenuSoon();
+    } else {
+      answerRows(res.rows, t("Here's what I found on our shelves:","Esto es lo que encontr\u00E9 en nuestros estantes:"));
+    }
+  }
+
+  /* ===== Abstention: an artist Lobo has no file on =====
+     If a visitor asks about an artist who is neither in Lobo's
+     knowledge base nor on our shelves, he says so plainly and points
+     to Jett. He never improvises a biography. */
+  function knownPersonHit(text){
+    if(!K || !K.people) return false;
+    var lowT=text.toLowerCase();
+    for(var i=0;i<K.people.length;i++){
+      var keys=K.people[i].keywords||K.people[i].aliases||[];
+      for(var j=0;j<keys.length;j++){ if(lowT.indexOf(keys[j])>-1) return true; }
+    }
+    return false;
+  }
+  var ABSTAIN_STOP=["station","manager","owner","boss","jett","lobo","radio","network","sponsor","weather","price","cost"];
+  function artistAbstain(text){
+    var nq=normTxt(text), m=null;
+    if(m=nq.match(/^who is (.+)$/)) nq=m[1];
+    else if(m=nq.match(/^who s (.+)$/)) nq=m[1];
+    else if(m=nq.match(/^tell me about (.+)$/)) nq=m[1];
+    else if(m=nq.match(/^what do you know about (.+)$/)) nq=m[1];
+    else if(m=nq.match(/^do you know (.+)$/)) nq=m[1];
+    else if(m=nq.match(/^quien es (.+)$/)) nq=m[1];
+    else if(m=nq.match(/^hablame de (.+)$/)) nq=m[1];
+    else if(m=nq.match(/^que sabes de (.+)$/)) nq=m[1];
+    else if(m=nq.match(/^conoces a (.+)$/)) nq=m[1];
+    else return false;
+    var cand=nq.trim();
+    if(cand.length<2) return false;
+    if(knownPersonHit(text)) return false;
+    if(ABSTAIN_STOP.some(function(w){ return cand.indexOf(w)>-1; })) return false;
+    if(CAT){
+      var res=searchCatalog(cand,"artist");
+      if(res.rows.length){
+        answerRows(res.rows, t("I don't have a file on "+res.rows[0].artist+" yet, but here's what's on our shelves by them:","Todav\u00EDa no tengo una ficha de "+res.rows[0].artist+", pero esto es lo que tenemos en nuestros estantes de ese artista:"));
+        return true;
+      }
+    }
+    state.misses=0;
+    bot(t("I don't know that one yet \u2014 I'm still learning our artists, and I won't make anything up. Jett can tell you more: info@loboradio.com","Todav\u00EDa no conozco a ese artista \u2014 sigo aprendiendo sobre nuestros artistas, y no voy a inventar nada. Jett puede contarte m\u00E1s: info@loboradio.com"));
+    mainMenuSoon();
+    return true;
   }
 
   function mainMenu(){
@@ -261,6 +441,9 @@ atOptions = {'key' : '60965a643bd61658c93f894e445196d7','format' : 'iframe','hei
       else { bot(t("Done — your message is on Jett's desk. A real person will get back to you. Anything else I can do in the meantime?","Listo — tu mensaje está en el escritorio de Jett. Una persona real te responderá. ¿Algo más en lo que pueda ayudar?")); mainMenu(); }
       return;
     }
+    /* Stage 2: catalog questions are answered from our own shelves first */
+    if(runCatalog(text)) return;
+    if(artistAbstain(text)) return;
     /* free-text intents */
     var intent=matchIntent(text);
     if(intent==="listen") return flowListen();
@@ -293,7 +476,7 @@ atOptions = {'key' : '60965a643bd61658c93f894e445196d7','format' : 'iframe','hei
     if(p.classList.contains("open") && !els["lobo-log"].children.length){
       if(K){ greet(); }
       else {
-        fetch("lobo-knowledge.json").then(function(r){return r.json();}).then(function(j){ K=j; greet(); })
+        fetch("lobo-knowledge.json").then(function(r){return r.json();}).then(function(j){ K=j; buildFlagAllow(); greet(); })
         .catch(function(){ bot("Sorry — my training file didn't load. Please email info@loboradio.com and a real person will help you."); });
       }
     }
